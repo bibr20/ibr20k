@@ -1201,16 +1201,17 @@
           throw new Error("عنوان رابط التقييم غير صالح.");
         }
 
-        // عند الاختبار المحلي، افتح صفحة review.html المحلية
-        if (
-          window.location.hostname === "localhost" ||
-          window.location.hostname === "127.0.0.1"
-        ) {
+       // عند الاختبار المحلي، افتح صفحة التقييم داخل مجلد المتجر الصحيح
+      if (
+             window.location.hostname === "localhost" ||
+             window.location.hostname === "127.0.0.1"
+         ) {
+          const localReviewUrl = new URL("review.html", window.location.href);
+
           destination.protocol = window.location.protocol;
           destination.host = window.location.host;
-          destination.pathname = "/review.html";
-        }
-
+         destination.pathname = localReviewUrl.pathname;
+           }
         content.innerHTML = `
             <a
                 href="${destination.href}"
