@@ -1,0 +1,1771 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#68452e">
+
+    <meta name="description"
+        content="IBR للأثاث الخشبي — أثاث خشبي بتصاميم عملية ولمسات أنيقة في جميع أنحاء المملكة العربية السعودية.">
+
+    <title>من نحن IBR20 | للأثاث الخشبي</title>
+
+    <!-- مراقبة الأخطاء -->
+    <script src="assets/js/ibr-sentry.js"></script>
+
+    <!-- ملفات التصميم -->
+    <link href="assets/css/style.css" rel="stylesheet">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        #ibr-about {
+            --bg: #f8f5ef;
+            --paper: #fffdfa;
+            --brown: #654733;
+            --deep: #38291f;
+            --accent: #ae8966;
+            --gold: #c5a987;
+            --soft: #eee4d7;
+            --muted: #796b60;
+            --border: #e8dfd4;
+            --shadow: 0 18px 55px rgba(63, 43, 28, .065);
+
+            margin: 0;
+            background: var(--bg);
+            color: var(--deep);
+            font-family: "Tajawal", sans-serif;
+            line-height: 1.9;
+            overflow-x: hidden;
+            min-height: 100%;
+            direction: rtl;
+            text-align: right;
+        }
+
+        #ibr-about * {
+            box-sizing: border-box;
+        }
+
+        #ibr-about {
+            scroll-behavior: smooth;
+        }
+
+        #ibr-about button,
+        #ibr-about a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        #ibr-about a {
+            color: inherit;
+        }
+
+        #ibr-about button {
+            font: inherit;
+        }
+
+        #ibr-about ::selection {
+            background: #d9c2a7;
+            color: #38291f;
+        }
+
+        #ibr-about .wrap {
+            width: min(1120px, calc(100% - 36px));
+            margin: auto;
+        }
+
+        #ibr-about .section {
+            padding: 95px 0;
+        }
+
+        #ibr-about .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            color: #9a795c;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        #ibr-about .eyebrow:before {
+            content: "";
+            width: 26px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        #ibr-about h1,
+        #ibr-about h2,
+        #ibr-about h3,
+        #ibr-about p {
+            margin-top: 0;
+        }
+
+        #ibr-about h1,
+        #ibr-about h2,
+        #ibr-about h3 {
+            line-height: 1.55;
+        }
+
+        #ibr-about h2 {
+            font-size: clamp(27px, 4vw, 43px);
+            font-weight: 800;
+            letter-spacing: -.6px;
+            margin: 15px 0 23px;
+        }
+
+        #ibr-about p {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        #ibr-about .highlight {
+            color: #a77d57;
+        }
+
+        #ibr-about .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 13px;
+            min-height: 54px;
+            padding: 12px 27px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            transition: transform .25s, background .25s, box-shadow .25s;
+        }
+
+        #ibr-about .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        #ibr-about .btn-primary {
+            background: var(--brown);
+            color: white;
+            box-shadow: 0 12px 25px #65473322;
+        }
+
+        #ibr-about .btn-primary:hover {
+            background: #4d3424;
+        }
+
+        #ibr-about .btn-outline {
+            border: 1px solid #bfa88f;
+            color: var(--brown);
+        }
+
+        #ibr-about .btn-outline:hover {
+            background: #f1e7dc;
+        }
+
+        #ibr-about .btn:focus-visible,
+        #ibr-about .social-link:focus-visible,
+        #ibr-about details:focus-visible {
+            outline: 3px solid #a9825c;
+            outline-offset: 4px;
+        }
+
+        /* الشريط العلوي */
+        #ibr-about .topbar {
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+            background: rgba(255, 253, 249, .85);
+        }
+
+        #ibr-about .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            direction: rtl;
+        }
+
+        #ibr-about .identity {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            direction: rtl;
+        }
+
+        #ibr-about .brand {
+            font-family: Cairo, sans-serif;
+            font-weight: 800;
+            font-size: 30px;
+            letter-spacing: 3px;
+            color: var(--brown);
+            line-height: 1.2;
+        }
+
+        #ibr-about .brand-caption {
+            font-size: 11px;
+            color: var(--muted);
+            border-right: 1px solid #c9b6a3;
+            padding-right: 12px;
+            line-height: 1.5;
+        }
+
+        #ibr-about .nav-note {
+            font-size: 12px;
+            color: #9b8774;
+        }
+
+        /* الواجهة الرئيسية */
+        #ibr-about .hero {
+            position: relative;
+            isolation: isolate;
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 12% 20%, #eadac6 0%, transparent 42%),
+                linear-gradient(125deg, #f8f5ef, #eee4d6);
+        }
+
+        #ibr-about .hero:before {
+            content: "";
+            position: absolute;
+            width: 540px;
+            height: 540px;
+            border: 1px solid #b79b7b55;
+            border-radius: 50%;
+            left: -190px;
+            top: -190px;
+            z-index: -1;
+        }
+
+        #ibr-about .hero:after {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border: 1px solid #b79b7b44;
+            border-radius: 50%;
+            left: -100px;
+            top: -90px;
+            z-index: -1;
+        }
+
+        #ibr-about .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            align-items: center;
+            gap: 65px;
+            padding: 75px 0;
+            direction: rtl;
+        }
+
+        #ibr-about .hero h1 {
+            font-size: clamp(36px, 5.2vw, 65px);
+            line-height: 1.4;
+            margin: 18px 0 23px;
+            font-weight: 800;
+        }
+
+        #ibr-about .hero p {
+            max-width: 550px;
+            font-size: 17px;
+        }
+
+        #ibr-about .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            justify-content: flex-start;
+        }
+
+        #ibr-about .hero-art {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+        }
+
+        #ibr-about .art-circle {
+            width: min(100%, 340px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #dfcdb7, #f5e9db);
+            border: 1px solid #c6ac8f;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: inset 0 0 0 18px #ffffff35;
+        }
+
+        #ibr-about .art-inner {
+            width: 74%;
+            height: 74%;
+            border: 1px solid #b59a7c;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        #ibr-about .art-inner strong {
+            font-family: Cairo, sans-serif;
+            font-size: 68px;
+            letter-spacing: 5px;
+            line-height: 1.4;
+            color: #75543b;
+        }
+
+        #ibr-about .art-inner span {
+            font-size: 13px;
+            color: #92745a;
+        }
+
+        #ibr-about .art-tag {
+            position: absolute;
+            background: #fffdf9;
+            border: 1px solid #e6d9c9;
+            border-radius: 8px;
+            padding: 11px 18px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #765940;
+            box-shadow: var(--shadow);
+        }
+
+        #ibr-about .tag-one {
+            right: 0;
+            top: 40px;
+        }
+
+        #ibr-about .tag-two {
+            left: 0;
+            bottom: 35px;
+        }
+
+        /* التعريف بالورشة */
+        #ibr-about .intro-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 75px;
+            align-items: start;
+            direction: rtl;
+        }
+
+        #ibr-about .intro-side {
+            padding: 25px;
+            border-right: 3px solid var(--accent);
+            background: #f0e8de;
+            border-radius: 0 12px 12px 0;
+        }
+
+        #ibr-about .intro-side strong {
+            display: block;
+            font-size: 22px;
+            color: var(--brown);
+            margin-bottom: 9px;
+        }
+
+        #ibr-about .intro-side p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* فلسفة العمل */
+        #ibr-about .philosophy {
+            background: var(--deep);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #ibr-about .philosophy:after {
+            content: "IBR";
+            position: absolute;
+            left: -30px;
+            bottom: -100px;
+            font: bold 230px Cairo, sans-serif;
+            color: #ffffff06;
+            pointer-events: none;
+        }
+
+        #ibr-about .philosophy h2 {
+            color: white;
+        }
+
+        #ibr-about .philosophy .lead {
+            max-width: 780px;
+            font-size: 19px;
+            color: #d9cbbd;
+        }
+
+        #ibr-about .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 45px;
+            position: relative;
+            z-index: 1;
+        }
+
+        #ibr-about .philosophy-card {
+            padding: 30px 25px;
+            border: 1px solid #ffffff25;
+            border-radius: 13px;
+            background: #ffffff09;
+            transition: background .3s, transform .3s;
+        }
+
+        #ibr-about .philosophy-card:hover {
+            background: #ffffff13;
+            transform: translateY(-5px);
+        }
+
+        #ibr-about .philosophy-card .index {
+            color: #c9a780;
+            font: 700 25px Cairo, sans-serif;
+        }
+
+        #ibr-about .philosophy-card h3 {
+            font-size: 19px;
+            margin: 13px 0;
+            color: #fff;
+        }
+
+        #ibr-about .philosophy-card p {
+            color: #c6b8aa;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* الخدمات */
+        #ibr-about .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 36px;
+        }
+
+        #ibr-about .service {
+            position: relative;
+            background: var(--paper);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 34px;
+            min-height: 210px;
+            overflow: hidden;
+            transition: transform .3s, box-shadow .3s;
+        }
+
+        #ibr-about .service:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        #ibr-about .service:after {
+            content: "";
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border: 1px solid #d9c7b3;
+            border-radius: 50%;
+            left: -45px;
+            top: -45px;
+        }
+
+        #ibr-about .service-number {
+            font: 800 13px Cairo, sans-serif;
+            color: var(--accent);
+        }
+
+        #ibr-about .service h3 {
+            font-size: 21px;
+            margin: 15px 0 10px;
+        }
+
+        #ibr-about .service p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* العبارة الرئيسية */
+        #ibr-about .quote-band {
+            padding: 65px 20px;
+            background: #eae0d3;
+            text-align: center;
+        }
+
+        #ibr-about .quote-band blockquote {
+            max-width: 780px;
+            margin: 0 auto;
+            font-size: clamp(22px, 3.5vw, 35px);
+            font-weight: 800;
+            line-height: 1.8;
+            color: #644833;
+        }
+
+        #ibr-about .quote-band small {
+            display: block;
+            margin-top: 15px;
+            color: #9b7a5e;
+            font-size: 13px;
+        }
+
+        /* رحلة التصميم */
+        #ibr-about .journey {
+            background: #fffdf9;
+        }
+
+        #ibr-about .journey-intro {
+            max-width: 680px;
+        }
+
+        #ibr-about .timeline {
+            position: relative;
+            margin-top: 45px;
+            display: grid;
+            gap: 20px;
+            direction: rtl;
+        }
+
+        #ibr-about .timeline:before {
+            content: "";
+            position: absolute;
+            right: 28px;
+            top: 28px;
+            bottom: 28px;
+            width: 2px;
+            background: #e2d3c2;
+        }
+
+        #ibr-about .timeline-item {
+            position: relative;
+            display: grid;
+            grid-template-columns: 58px 1fr;
+            gap: 20px;
+            align-items: start;
+            direction: rtl;
+        }
+
+        #ibr-about .timeline-dot {
+            position: relative;
+            z-index: 1;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--brown);
+            color: white;
+            font: 700 16px Cairo, sans-serif;
+            box-shadow: 0 0 0 7px #fffdf9;
+        }
+
+        #ibr-about .timeline-content {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: #faf6f0;
+            padding: 25px 28px;
+            transition: transform .3s;
+        }
+
+        #ibr-about .timeline-content:hover {
+            transform: translateX(-4px);
+        }
+
+        #ibr-about .timeline-content h3 {
+            font-size: 20px;
+            margin: 0 0 8px;
+        }
+
+        #ibr-about .timeline-content p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* المزايا */
+        #ibr-about .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 17px;
+            margin-top: 36px;
+        }
+
+        #ibr-about .benefit {
+            padding: 28px;
+            background: #fffdfa;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+        }
+
+        #ibr-about .benefit-mark {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 43px;
+            height: 43px;
+            background: #eee3d6;
+            border-radius: 11px;
+            color: var(--brown);
+            font-size: 21px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        #ibr-about .benefit h3 {
+            font-size: 18px;
+            margin: 0 0 10px;
+        }
+
+        #ibr-about .benefit p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* الأسئلة الشائعة */
+        #ibr-about .faq {
+            background: #f0e8de;
+        }
+
+        #ibr-about .faq-list {
+            max-width: 830px;
+            margin: 35px auto 0;
+        }
+
+        #ibr-about details {
+            background: #fffdf9;
+            border: 1px solid #e3d5c4;
+            border-radius: 11px;
+            margin-bottom: 12px;
+            padding: 0 23px;
+        }
+
+        #ibr-about summary {
+            cursor: pointer;
+            padding: 19px 0;
+            font-weight: 800;
+            color: var(--brown);
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        #ibr-about summary::-webkit-details-marker {
+            display: none;
+        }
+
+        #ibr-about summary:after {
+            content: "+";
+            font-size: 23px;
+            line-height: 1;
+        }
+
+        #ibr-about details[open] summary:after {
+            content: "−";
+        }
+
+        #ibr-about details p {
+            padding-bottom: 20px;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* التواصل */
+        #ibr-about .contact {
+            padding: 95px 0;
+            background: var(--deep);
+            color: white;
+        }
+
+        #ibr-about .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            direction: rtl;
+        }
+
+        #ibr-about .contact h2 {
+            color: white;
+        }
+
+        #ibr-about .contact p {
+            color: #d5c7b9;
+        }
+
+        #ibr-about .contact-panel {
+            border: 1px solid #ffffff25;
+            background: #ffffff08;
+            border-radius: 17px;
+            padding: 30px;
+        }
+
+        #ibr-about .social-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 19px 18px;
+            border: 1px solid #ffffff24;
+            border-radius: 9px;
+            text-decoration: none;
+            margin-bottom: 12px;
+            background: #ffffff08;
+            transition: background .2s, transform .2s;
+            direction: rtl;
+            text-align: right;
+        }
+
+        #ibr-about .social-link:hover {
+            background: #ffffff19;
+            transform: translateX(-4px);
+        }
+
+        #ibr-about .social-link strong {
+            font-size: 15px;
+        }
+
+        #ibr-about .social-link small {
+            color: #c4b09c;
+        }
+
+        #ibr-about .social-link .arrow {
+            color: #d9b28d;
+            font-size: 22px;
+        }
+
+        #ibr-about .contact-place {
+            border-top: 1px solid #ffffff25;
+            margin-top: 20px;
+            padding-top: 20px;
+            color: #d1bfae;
+            font-size: 14px;
+        }
+
+        #ibr-about .contact-place strong {
+            color: white;
+        }
+
+        /* التذييل */
+        #ibr-about .footer {
+            background: #2d211a;
+            color: #c6b5a4;
+            text-align: center;
+            padding: 34px 15px;
+            font-size: 13px;
+        }
+
+        #ibr-about .footer strong {
+            display: block;
+            font: 800 25px Cairo, sans-serif;
+            letter-spacing: 3px;
+            color: #e9d7c1;
+        }
+
+        #ibr-about .footer span {
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* تأثير الظهور */
+        #ibr-about .reveal {
+            opacity: 1;
+            transform: none;
+        }
+
+        html.js-ready #ibr-about .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity .65s ease, transform .65s ease;
+        }
+
+        html.js-ready #ibr-about .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* الشاشات المتوسطة */
+        @media (max-width: 850px) {
+
+            #ibr-about .hero-grid,
+            #ibr-about .intro-grid,
+            #ibr-about .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            #ibr-about .hero-grid {
+                padding: 60px 0;
+            }
+
+            #ibr-about .hero-art {
+                min-height: 280px;
+            }
+
+            #ibr-about .art-circle {
+                max-width: 260px;
+            }
+
+            #ibr-about .art-inner strong {
+                font-size: 48px;
+            }
+
+            #ibr-about .philosophy-grid,
+            #ibr-about .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            #ibr-about .section {
+                padding: 70px 0;
+            }
+        }
+
+        /* الهواتف */
+        @media (max-width: 600px) {
+            #ibr-about .wrap {
+                width: calc(100% - 28px);
+            }
+
+            #ibr-about .hero {
+                min-height: auto;
+            }
+
+            #ibr-about .hero h1 {
+                font-size: 36px;
+            }
+
+            #ibr-about .hero p {
+                font-size: 15px;
+            }
+
+            #ibr-about .hero-art {
+                min-height: 250px;
+            }
+
+            #ibr-about .art-circle {
+                max-width: 220px;
+            }
+
+            #ibr-about .art-tag {
+                font-size: 10px;
+                padding: 8px 11px;
+            }
+
+            #ibr-about .tag-one {
+                right: 0;
+                top: 18px;
+            }
+
+            #ibr-about .tag-two {
+                left: 0;
+                bottom: 10px;
+            }
+
+            #ibr-about .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            #ibr-about .service {
+                min-height: auto;
+                padding: 27px;
+            }
+
+            #ibr-about .timeline-content {
+                padding: 20px;
+            }
+
+            #ibr-about .timeline-item {
+                gap: 12px;
+            }
+
+            #ibr-about .timeline-content h3 {
+                font-size: 17px;
+            }
+
+            #ibr-about .hero-actions {
+                flex-direction: column;
+            }
+
+            #ibr-about .hero-actions .btn {
+                width: 100%;
+            }
+
+            #ibr-about .nav-note {
+                display: none;
+            }
+
+            #ibr-about .contact-panel {
+                padding: 18px;
+            }
+
+            #ibr-about .philosophy-card {
+                padding: 25px;
+            }
+
+            #ibr-about .section {
+                padding: 58px 0;
+            }
+        }
+
+        /* تقليل الحركة */
+        @media (prefers-reduced-motion: reduce) {
+            #ibr-about {
+                scroll-behavior: auto;
+            }
+
+            #ibr-about *,
+            #ibr-about *:before,
+            #ibr-about *:after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            html.js-ready #ibr-about .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        /* ضبط اتجاه العربية */
+        html[dir="rtl"],
+        body {
+            direction: rtl;
+        }
+
+        #ibr-about .hero-copy,
+        #ibr-about .intro-grid,
+        #ibr-about .journey-intro,
+        #ibr-about .contact-grid {
+            text-align: right;
+        }
+
+        #ibr-about .intro-side {
+            border-right: 3px solid var(--accent);
+            border-left: 0;
+            border-radius: 0 12px 12px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- رأس الموقع -->
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">IBR20</span>
+            <span>للأثاث الخشبي</span>
+        </a>
+
+        <button aria-expanded="false" aria-label="فتح القائمة" class="menu-toggle">
+            ☰
+        </button>
+
+        <nav class="nav">
+
+            <a href="ibr-ai.html">
+                مساعد IBR
+            </a>
+            <a href="index.html">الرئيسية</a>
+
+            <a href="products.html">المنتجات</a>
+
+            <a class="active" href="IBR20_about.html">من نحن</a>
+
+            <a href="contact.html">التواصل والاستفسارات</a>
+
+            <a href="track-order.html">تتبّع طلبك</a>
+
+            <a href="track-inquiry.html">متابعة الاستفسار</a>
+
+            <a href="wishlist.html">القائمة المفضلة</a>
+
+            <a href="cart.html">
+                السلة
+                <span class="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- عنوان الصفحة -->
+    <section class="page-hero">
+        <div class="wrap">
+            <h1>من نحن</h1>
+            <p>أثاث نصنعه ليفهم احتياجاتك.</p>
+        </div>
+    </section>
+
+    <div id="ibr-about">
+
+        <!-- الواجهة الرئيسية -->
+        <header class="hero">
+
+            <div class="wrap hero-grid">
+
+                <div>
+
+                    <span class="eyebrow">تعرف على IBR</span>
+
+                    <h1>
+                        أثاث نصنعه
+                        <br>
+                        <span class="highlight">ليفهم احتياجاتك.</span>
+                    </h1>
+
+                    <p>
+                        نؤمن أن الأثاث الجيد لا يبدأ من الشكل وحده،
+                        بل من فهم الأشخاص الذين سيستخدمونه.
+                        في IBR نهتم بصناعة أثاث خشبي يجمع بين
+                        التصميم العملي والتفاصيل التي تناسب احتياجات الأسرة.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a class="btn btn-primary" href="#journey">
+                            اكتشف طريقة عملنا
+                            <span aria-hidden="true">←</span>
+                        </a>
+
+                        <a class="btn btn-outline" href="#contact">
+                            تواصل معنا
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+
+                    <div class="art-circle">
+
+                        <div class="art-inner">
+                            <strong>IBR</strong>
+                            <span>اختر أثاثك على ذوقك</span>
+                        </div>
+
+                    </div>
+
+                    <div class="art-tag tag-one">
+                        تصميم حسب الاحتياج
+                    </div>
+
+                    <div class="art-tag tag-two">
+                        تفاصيل نختارها معًا
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- هويتنا -->
+        <section class="section">
+
+            <div class="wrap intro-grid">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">01 / هويتنا</span>
+
+                    <h2>
+                        من نحن؟
+                        <br>
+                        <span class="highlight">تعرف على ورشتنا.</span>
+                    </h2>
+
+                    <div class="intro-side">
+
+                        <strong>IBR20 | للأثاث الخشبي</strong>
+
+                        <p>
+                            ورشة لصناعة الأثاث الخشبي في مكة المكرمة،
+                            مع اهتمام خاص بأثاث الأطفال.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="reveal">
+
+                    <p>
+                        في IBR نعمل على صناعة قطع أثاث خشبية
+                        بتصاميم بسيطة ومدروسة، مع الاهتمام بوظيفة
+                        القطعة وتفاصيل استخدامها اليومي.
+                    </p>
+
+                    <p>
+                        لا ننظر إلى الأثاث باعتباره مجرد عنصر
+                        يملأ المساحة؛ بل نرى أن اختيار المقاسات
+                        والخامات والشكل المناسب يمكن أن يصنع
+                        فرقًا في تجربة استخدامه.
+                    </p>
+
+                    <p>
+                        ولهذا نحرص على الاستماع إلى احتياجات العميل
+                        ومناقشة الخيارات المتاحة قبل التنفيذ،
+                        لنصل معًا إلى تصميم يتناسب مع ذوقه واحتياجاته.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- فلسفتنا -->
+        <section class="section philosophy">
+
+            <div class="wrap">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">02 / فلسفتنا</span>
+
+                    <h2>ما الذي نهتم به في IBR؟</h2>
+
+                    <p class="lead">
+                        نؤمن أن صناعة الأثاث الجيد تتطلب الاهتمام
+                        بثلاثة جوانب مترابطة: المستخدم، والتصميم،
+                        والتفاصيل.
+                    </p>
+
+                </div>
+
+                <div class="philosophy-grid">
+
+                    <article class="philosophy-card reveal">
+
+                        <div class="index">01</div>
+
+                        <h3>فهم الاحتياج</h3>
+
+                        <p>
+                            نبدأ بالتعرف على الغرض من القطعة،
+                            ومن سيستخدمها، والمساحة التي ستوضع فيها.
+                        </p>
+
+                    </article>
+
+                    <article class="philosophy-card reveal">
+
+                        <div class="index">02</div>
+
+                        <h3>التصميم العملي</h3>
+
+                        <p>
+                            نبحث عن التوازن بين المظهر وطريقة
+                            الاستخدام والمقاسات المناسبة.
+                        </p>
+
+                    </article>
+
+                    <article class="philosophy-card reveal">
+
+                        <div class="index">03</div>
+
+                        <h3>الاهتمام بالتفاصيل</h3>
+
+                        <p>
+                            نناقش الخامات والألوان والتشطيبات
+                            والمواصفات قبل اعتماد التصميم.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- خدماتنا -->
+        <section class="section">
+
+            <div class="wrap">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">03 / خدماتنا</span>
+
+                    <h2>
+                        ماذا نقدم
+                        <span class="highlight">لعملائنا؟</span>
+                    </h2>
+
+                    <p>
+                        نركز على صناعة الأثاث الخشبي،
+                        مع توفير خيارات للتفصيل والتخصيص
+                        حسب الإمكانيات المتاحة.
+                    </p>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service reveal">
+
+                        <div class="service-number">01 / PRODUCTS</div>
+
+                        <h3>كراسي الأطفال</h3>
+
+                        <p>
+                            كراسي خشبية بتصاميم ومقاسات مختلفة،
+                            مع إمكانية مناقشة التعديلات المناسبة للاستخدام.
+                        </p>
+
+                    </article>
+
+                    <article class="service reveal">
+
+                        <div class="service-number">02 / TABLES</div>
+
+                        <h3>الطاولات الخشبية</h3>
+
+                        <p>
+                            طاولات عملية يمكن مناقشة مقاساتها
+                            وألوانها وفق احتياجات العميل.
+                        </p>
+
+                    </article>
+
+                    <article class="service reveal">
+
+                        <div class="service-number">03 / CUSTOM</div>
+
+                        <h3>التفصيل حسب الطلب</h3>
+
+                        <p>
+                            مناقشة أفكار وتصاميم خاصة واختيار
+                            الأبعاد والتفاصيل المناسبة قبل التنفيذ.
+                        </p>
+
+                    </article>
+
+                    <article class="service reveal">
+
+                        <div class="service-number">04 / CONSULTATION</div>
+
+                        <h3>التعاون في اختيار التصميم</h3>
+
+                        <p>
+                            نساعد العميل على تحديد المواصفات
+                            المناسبة بناءً على احتياجاته والخيارات
+                            المتاحة في الورشة.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- العبارة الرئيسية -->
+        <div class="quote-band">
+
+            <div class="reveal">
+
+                <blockquote>
+                    «اختر أثاثك على ذوقك»
+                </blockquote>
+
+                <small>
+                    لأن لكل أسرة احتياجاتها، ولكل مساحة تفاصيلها.
+                </small>
+
+            </div>
+
+        </div>
+
+        <!-- أطفالكم -->
+        <section class="section">
+
+            <div class="wrap">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">04 / أطفالكم</span>
+
+                    <h2>
+                        كيف نضيف قيمة
+                        <span class="highlight">لحياة أطفالكم؟</span>
+                    </h2>
+
+                    <p style="max-width:760px">
+                        يستخدم الطفل الأثاث خلال أنشطة متعددة
+                        مثل الرسم والقراءة واللعب. لذلك نهتم
+                        بمناقشة ما يناسب عمره ومقاساته وطريقة
+                        استخدامه، بدل الاعتماد على شكل الكرسي وحده.
+                    </p>
+
+                </div>
+
+                <div class="benefits-grid">
+
+                    <article class="benefit reveal">
+
+                        <div class="benefit-mark">01</div>
+
+                        <h3>مراعاة المقاسات</h3>
+
+                        <p>
+                            نناقش طول الطفل والأبعاد المناسبة
+                            للكرسي أو الطاولة، مع مراعاة الاستخدام المقصود.
+                        </p>
+
+                    </article>
+
+                    <article class="benefit reveal">
+
+                        <div class="benefit-mark">02</div>
+
+                        <h3>الاهتمام بالاستخدام اليومي</h3>
+
+                        <p>
+                            نراعي سهولة استخدام القطعة وطبيعة
+                            الأنشطة التي سيقوم بها الطفل.
+                        </p>
+
+                    </article>
+
+                    <article class="benefit reveal">
+
+                        <div class="benefit-mark">03</div>
+
+                        <h3>مشاركة الوالدين</h3>
+
+                        <p>
+                            نتيح للوالدين مناقشة التصميم
+                            والمقاسات والألوان قبل بدء عملية التصنيع.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- رحلة التصميم -->
+        <section class="section journey" id="journey">
+
+            <div class="wrap">
+
+                <div class="journey-intro reveal">
+
+                    <span class="eyebrow">05 / رحلة التصميم</span>
+
+                    <h2>
+                        من فكرتك
+                        <span class="highlight">إلى قطعة أثاث.</span>
+                    </h2>
+
+                    <p>
+                        عندما ترغب في تفصيل كرسي لطفلك،
+                        نتعاون معك في أربع مراحل واضحة
+                        قبل الوصول إلى المنتج النهائي.
+                    </p>
+
+                </div>
+
+                <div class="timeline">
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-dot">01</div>
+
+                        <div class="timeline-content">
+
+                            <h3>نستمع إلى احتياجاتك</h3>
+
+                            <p>
+                                نبدأ بمعرفة عمر الطفل وطوله
+                                ومقاساته والغرض من استخدام الكرسي،
+                                وأي متطلبات أخرى ترغب في مناقشتها.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-dot">02</div>
+
+                        <div class="timeline-content">
+
+                            <h3>نناقش التصميم والمقاسات</h3>
+
+                            <p>
+                                نراجع شكل الكرسي وأبعاده وألوانه
+                                وخاماته، ونناقش التعديلات الممكنة
+                                للوصول إلى تصميم مناسب.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-dot">03</div>
+
+                        <div class="timeline-content">
+
+                            <h3>نعتمد التفاصيل</h3>
+
+                            <p>
+                                نتفق على المواصفات النهائية
+                                والتكلفة والمدة المتوقعة للتنفيذ،
+                                حتى تكون التفاصيل واضحة قبل البدء.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-dot">04</div>
+
+                        <div class="timeline-content">
+
+                            <h3>نبدأ التصنيع</h3>
+
+                            <p>
+                                بعد الاتفاق على التفاصيل،
+                                نبدأ صناعة القطعة وفق المواصفات
+                                المعتمدة، مع الاهتمام بالتشطيب
+                                والتفاصيل المتفق عليها.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- الأسئلة الشائعة -->
+        <section class="section faq">
+
+            <div class="wrap">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">06 / أسئلة شائعة</span>
+
+                    <h2>قبل أن تبدأ طلبك</h2>
+
+                    <p>
+                        إجابات مختصرة عن بعض الأسئلة المتعلقة بالتفصيل.
+                    </p>
+
+                </div>
+
+                <div class="faq-list">
+
+                    <details class="reveal">
+
+                        <summary>هل يمكن تعديل مقاسات الكرسي؟</summary>
+
+                        <p>
+                            يمكن مناقشة المقاسات المطلوبة وإمكانية
+                            تنفيذها بحسب التصميم والخامات المتاحة
+                            في الورشة.
+                        </p>
+
+                    </details>
+
+                    <details class="reveal">
+
+                        <summary>كيف أحدد المقاس المناسب لطفلي؟</summary>
+
+                        <p>
+                            يمكنك مشاركة عمر الطفل وطوله ومقاساته
+                            وطريقة استخدام الكرسي، وسنناقش معك
+                            الأبعاد والخيارات الممكنة قبل اعتماد الطلب.
+                        </p>
+
+                    </details>
+
+                    <details class="reveal">
+
+                        <summary>هل يمكن اختيار لون مختلف؟</summary>
+
+                        <p>
+                            يمكن مناقشة الألوان والتشطيبات المتاحة،
+                            ويعتمد التنفيذ على طبيعة المنتج والخامة.
+                        </p>
+
+                    </details>
+
+                    <details class="reveal">
+
+                        <summary>هل يمكن تنفيذ تصميم خاص؟</summary>
+
+                        <p>
+                            يمكنك إرسال صورة مرجعية أو وصف لفكرتك
+                            عبر واتساب، وسنراجع إمكانية تنفيذها
+                            ونناقش التفاصيل والتكلفة.
+                        </p>
+
+                    </details>
+
+                    <details class="reveal">
+
+                        <summary>كيف أعرف السعر ومدة التنفيذ؟</summary>
+
+                        <p>
+                            يتم تحديد السعر والمدة المتوقعة بعد
+                            معرفة المقاسات والخامات والتفاصيل المطلوبة.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- التواصل -->
+        <section class="contact" id="contact">
+
+            <div class="wrap contact-grid">
+
+                <div class="reveal">
+
+                    <span class="eyebrow">07 / تواصل معنا</span>
+
+                    <h2>
+                        هل لديك فكرة
+                        <br>
+                        <span style="color:#c9a780">
+                            ترغب في تنفيذها؟
+                        </span>
+                    </h2>
+
+                    <p>
+                        سواء كنت تبحث عن كرسي لطفلك أو ترغب
+                        في مناقشة تصميم خاص، يسعدنا الاستماع
+                        إلى فكرتك ومساعدتك في تحديد الخيارات المتاحة.
+                    </p>
+
+                    <a class="btn btn-primary"
+                        href="https://wa.me/966595811980?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D8%B1%D8%B4%D8%A9%20IBR"
+                        rel="noopener noreferrer" target="_blank">
+                        ابدأ طلبك عبر واتساب
+                        <span aria-hidden="true">←</span>
+                    </a>
+
+                </div>
+
+                <div class="contact-panel reveal">
+
+                    <a class="social-link"
+                        href="https://wa.me/966595811980?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D8%B1%D8%B4%D8%A9%20IBR"
+                        rel="noopener noreferrer" target="_blank">
+
+                        <div>
+                            <strong>واتساب</strong>
+                            <br>
+                            <small>0595811980 | الطلبات والاستفسارات</small>
+                        </div>
+
+                        <span aria-hidden="true" class="arrow">↗</span>
+
+                    </a>
+
+                    <a class="social-link" href="https://www.instagram.com/IBR_STORE213" rel="noopener noreferrer"
+                        target="_blank">
+
+                        <div>
+                            <strong>إنستغرام</strong>
+                            <br>
+                            <small>@IBR_STORE213</small>
+                        </div>
+
+                        <span aria-hidden="true" class="arrow">↗</span>
+
+                    </a>
+
+                    <a class="social-link" href="https://www.tiktok.com/@ibr_kll8" rel="noopener noreferrer"
+                        target="_blank">
+
+                        <div>
+                            <strong>تيك توك</strong>
+                            <br>
+                            <small>@ibr_kll8</small>
+                        </div>
+
+                        <span aria-hidden="true" class="arrow">↗</span>
+
+                    </a>
+
+                    <div class="contact-place">
+
+                        <strong>موقع الورشة</strong>
+                        <br>
+                        مكة المكرمة، المملكة العربية السعودية
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- تذييل الصفحة -->
+        <footer class="footer">
+
+            <div class="footer-inner">
+
+                <div>
+
+                    <h3>IBR20 · للأثاث الخشبي</h3>
+
+                    <p>
+                        أثاث نصنعه ليفهم احتياجاتك.
+                        ورشة للأثاث الخشبي في مكة المكرمة،
+                        مع اهتمام بالتفاصيل والتصميم العملي.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>روابط المتجر</h3>
+
+                    <div class="footer-links">
+
+                        <a href="ibr-ai.html">
+                            مساعد IBR
+                        </a>
+
+                        <a href="products.html">المنتجات</a>
+
+                        <a href="IBR20_about.html">من نحن</a>
+
+                        <a href="contact.html">التواصل والاستفسارات</a>
+
+                        <a href="track-order.html">تتبّع طلبك</a>
+
+                        <a href="track-inquiry.html">متابعة الاستفسار</a>
+
+                        <a href="wishlist.html">القائمة المفضلة</a>
+
+                        <a href="cart.html">سلة المشتريات</a>
+
+                    </div>
+
+                    <a href="#privacy-settings" data-ibr-open-privacy>
+                        إعدادات الخصوصية
+                    </a>
+
+                </div>
+
+                <div>
+
+                    <h3>تواصل معنا</h3>
+
+                    <p>مكة المكرمة</p>
+
+                    <a href="https://wa.me/966595811980" rel="noopener" target="_blank">
+                        واتساب: +966595811980
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © IBR20 — جميع الحقوق محفوظة
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- وظائف الصفحة -->
+    <script>
+        (function () {
+            "use strict";
+
+            const items = document.querySelectorAll(".reveal");
+
+            if (
+                !("IntersectionObserver" in window) ||
+                window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            ) {
+                return;
+            }
+
+            const observer = new IntersectionObserver(
+                function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                {
+                    threshold: 0.06,
+                    rootMargin: "0px 0px 80px 0px"
+                }
+            );
+
+            items.forEach(function (item) {
+                observer.observe(item);
+            });
+
+            document.documentElement.classList.add("js-ready");
+
+            const questions = document.querySelectorAll(".faq details");
+
+            questions.forEach(function (question) {
+                question.addEventListener("toggle", function () {
+                    if (question.open) {
+                        questions.forEach(function (other) {
+                            if (other !== question) {
+                                other.open = false;
+                            }
+                        });
+                    }
+                });
+            });
+
+        })();
+    </script>
+
+    <!-- 1. مكتبة Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- 2. ملف المتجر -->
+    <script src="assets/js/store.js"></script>
+
+    <!-- 3. نظام تسجيل الدخول -->
+    <script src="assets/js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="شاركنا تجربتك مع منتجات IBR للأثاث الخشبي.">
+ 
+  <script src="assets/js/ibr-sentry.js"></script>
+ 
+  <title>تقييم منتجاتك IBR20 | للأثاث الخشبي</title>
+
+  <style>
+    :root {
+      --brown: #76543d;
+      --brown-dark: #513a2b;
+      --brown-light: #a78668;
+      --beige: #e8ddce;
+      --cream: #f8f5ef;
+      --white: #fff;
+      --text: #40362e;
+      --muted: #8d8176;
+      --border: #e9e1d7;
+      --gold: #d5a94f;
+      --success: #47785c;
+      --danger: #b34b43;
+      --shadow: 0 12px 35px rgba(77, 57, 39, .07);
+      --shadow-hover: 0 18px 42px rgba(77, 57, 39, .12);
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 90% 0%, rgba(232, 221, 206, .35), transparent 35%),
+        var(--cream);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    button,
+    textarea,
+    input {
+      font: inherit
+    }
+
+    button {
+      cursor: pointer
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid rgba(213, 169, 79, .7);
+      outline-offset: 3px;
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    .page {
+      width: min(100% - 36px, 980px);
+      margin: auto;
+      padding: 22px 0 55px
+    }
+
+    /* رأس الصفحة */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 0 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      text-align: center;
+      color: var(--brown-dark)
+    }
+
+    .brand-logo {
+      display: block;
+      max-width: 145px;
+      max-height: 70px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      margin: 0 auto 5px
+    }
+
+    .brand-name {
+      font-size: 34px;
+      font-weight: 900;
+      letter-spacing: 5px;
+      line-height: 1.3
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 1.5px
+    }
+
+    .brand-logo[hidden] {
+      display: none
+    }
+
+    /* المقدمة */
+    .intro {
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 48px 24px 36px;
+      margin: 22px 0 22px;
+      background: linear-gradient(135deg, #fff 0%, #f4ede3 100%);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .intro:before,
+    .intro:after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(118, 84, 61, .10);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .intro:before {
+      width: 220px;
+      height: 220px;
+      top: -130px;
+      right: -85px
+    }
+
+    .intro:after {
+      width: 160px;
+      height: 160px;
+      bottom: -110px;
+      left: -55px
+    }
+
+    .intro-content {
+      position: relative;
+      z-index: 1
+    }
+
+    .intro-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 16px;
+      border: 1px solid #e8ddce;
+      background: #fffaf3;
+      border-radius: 30px;
+      color: var(--brown);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .intro h1 {
+      margin: 15px 0 9px;
+      color: var(--brown-dark);
+      font-size: clamp(25px, 4vw, 36px);
+      line-height: 1.5;
+    }
+
+    .intro p {
+      max-width: 600px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 14px
+    }
+
+    .intro-decoration {
+      margin-top: 17px;
+      color: var(--gold);
+      font-size: 19px;
+      letter-spacing: 7px
+    }
+
+    /* بيانات العميل */
+    .customer-info {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 13px 18px;
+      margin: 0 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fff;
+      color: var(--brown);
+      font-size: 13px;
+    }
+
+    .order-number {
+      font-weight: 800
+    }
+
+    /* التنبيهات */
+    .notice {
+      display: none;
+      padding: 14px 18px;
+      border-radius: 13px;
+      margin: 18px 0;
+      font-size: 13px;
+      text-align: center;
+      border: 1px solid transparent;
+    }
+
+    .notice.error {
+      display: block;
+      background: #fff0ee;
+      color: var(--danger);
+      border-color: #f1d4d0
+    }
+
+    .notice.success {
+      display: block;
+      background: #edf6ef;
+      color: var(--success);
+      border-color: #d5e8d9
+    }
+
+    .notice.info {
+      display: block;
+      background: #f5efe7;
+      color: var(--brown);
+      border-color: #e8ddce
+    }
+
+    /* البطاقات العامة */
+    .account-summary,
+    .history-section,
+    .progress-panel {
+      margin: 0 0 22px;
+      padding: 23px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .summary-heading,
+    .section-heading {
+      margin-bottom: 17px
+    }
+
+    .summary-heading h2,
+    .section-heading h2 {
+      margin: 0;
+      color: var(--brown-dark);
+      font-size: 19px;
+    }
+
+    .summary-heading p,
+    .section-heading p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .summary-card {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      gap: 5px;
+      padding: 17px 12px;
+      background: #faf7f2;
+      border: 1px solid #eee6dc;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform .2s, border-color .2s;
+    }
+
+    .summary-card:hover {
+      transform: translateY(-3px);
+      border-color: #d7c3ad
+    }
+
+    .summary-card strong {
+      font-size: 25px;
+      color: var(--brown-dark);
+      line-height: 1.3
+    }
+
+    .summary-card span {
+      font-size: 11px;
+      color: var(--muted)
+    }
+
+    .summary-card:nth-child(2) {
+      background: #f3f7f2
+    }
+
+    .summary-card:nth-child(3) {
+      background: #fff8ec
+    }
+
+    .summary-card:nth-child(4) {
+      background: #f3f7f2
+    }
+
+    .summary-card:nth-child(5) {
+      background: #fff8ec
+    }
+
+    .summary-card:nth-child(6) {
+      background: #fff3f1
+    }
+
+    /* سجل التقييمات */
+    .history-list {
+      display: grid;
+      gap: 13px
+    }
+
+    .history-card {
+      padding: 17px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: #fffdfa;
+      transition: box-shadow .2s, border-color .2s;
+    }
+
+    .history-card:hover {
+      box-shadow: 0 8px 22px rgba(77, 57, 39, .06);
+      border-color: #d9c9b8
+    }
+
+    .history-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .history-product {
+      font-weight: 800;
+      color: var(--brown-dark);
+      font-size: 14px
+    }
+
+    .history-meta {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 4px
+    }
+
+    .history-stars {
+      color: var(--gold);
+      font-size: 19px;
+      letter-spacing: 2px;
+      direction: ltr;
+      white-space: nowrap;
+    }
+
+    .review-status {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 5px;
+      padding: 4px 11px;
+      border-radius: 30px;
+      background: #f2eee8;
+      color: var(--brown);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .review-status.pending {
+      background: #fff3dc;
+      color: #8a6427
+    }
+
+    .review-status.published {
+      background: #e8f2eb;
+      color: var(--success)
+    }
+
+    .review-status.rejected {
+      background: #f9e9e7;
+      color: var(--danger)
+    }
+
+    .history-text {
+      margin: 12px 0 0;
+      color: var(--text);
+      font-size: 13px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .history-images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 13px
+    }
+
+    .history-images img {
+      width: 78px;
+      height: 78px;
+      object-fit: cover;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+    }
+
+    .history-empty {
+      padding: 20px;
+      border: 1px dashed var(--border);
+      border-radius: 13px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+      background: #fcfaf7;
+    }
+
+    /* شريط الإنجاز */
+    .progress-panel {
+      display: none
+    }
+
+    .progress-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      color: var(--brown-dark);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .progress-count {
+      color: var(--brown);
+      white-space: nowrap;
+      font-size: 13px
+    }
+
+    .progress-track {
+      height: 10px;
+      overflow: hidden;
+      background: #eee8df;
+      border-radius: 99px
+    }
+
+    .progress-fill {
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, #b99a78, var(--brown));
+      border-radius: inherit;
+      transition: width .4s ease;
+    }
+
+    .progress-caption {
+      display: block;
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 11px
+    }
+
+    .privacy-note {
+      margin: 0 0 20px;
+      padding: 13px 16px;
+      border: 1px solid #e8ddce;
+      border-radius: 13px;
+      background: #f7f2eb;
+      color: #70563f;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    /* قائمة المنتجات */
+    .products-list {
+      display: grid;
+      gap: 22px
+    }
+
+    .product-card {
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 21px;
+      box-shadow: var(--shadow);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .product-card:hover {
+      box-shadow: var(--shadow-hover)
+    }
+
+    .product-top {
+      display: grid;
+      grid-template-columns: 170px minmax(0, 1fr);
+      gap: 22px;
+      padding: 22px;
+      align-items: center;
+      background: linear-gradient(115deg, #fff 65%, #faf6f0);
+    }
+
+    .product-image {
+      display: block;
+      width: 170px;
+      height: 155px;
+      object-fit: cover;
+      border-radius: 15px;
+      background: #f0ebe4;
+      border: 1px solid #eee6dc;
+    }
+
+    .product-name {
+      font-size: 19px;
+      color: var(--brown-dark);
+      margin: 0 0 7px;
+      font-weight: 800
+    }
+
+    .product-quantity {
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    .product-state {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 12px;
+      padding: 5px 13px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 700;
+      background: #f5eee5;
+      color: var(--brown);
+    }
+
+    .product-state.done {
+      background: #e9f2eb;
+      color: var(--success)
+    }
+
+    .review-form {
+      border-top: 1px solid var(--border);
+      padding: 23px
+    }
+
+    .field-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--brown-dark);
+      margin: 0 0 10px
+    }
+
+    .stars {
+      display: flex;
+      direction: ltr;
+      justify-content: flex-end;
+      gap: 9px;
+      margin: 5px 0 15px;
+    }
+
+    .star-button {
+      background: transparent;
+      border: 0;
+      padding: 0;
+      color: #ded7ce;
+      font-size: 38px;
+      line-height: 1;
+      transition: transform .15s, color .15s;
+    }
+
+    .star-button.active {
+      color: var(--gold)
+    }
+
+    .star-button:hover {
+      transform: scale(1.15)
+    }
+
+    .rating-description {
+      min-height: 25px;
+      margin: -5px 0 19px;
+      color: var(--brown);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .review-text {
+      display: block;
+      width: 100%;
+      min-height: 125px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      resize: vertical;
+      outline: none;
+      background: #fffdfa;
+      color: var(--text);
+      font-size: 13px;
+      transition: border-color .2s, box-shadow .2s;
+    }
+
+    .review-text:focus {
+      border-color: var(--brown);
+      box-shadow: 0 0 0 3px rgba(118, 84, 61, .08)
+    }
+
+    .review-text-counter {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 11px;
+      text-align: left;
+      direction: ltr;
+    }
+
+    /* رفع الصور */
+    .upload-area {
+      margin-top: 21px
+    }
+
+    .upload-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 17px;
+      border: 1px dashed #b9a38c;
+      border-radius: 11px;
+      color: var(--brown);
+      background: #fcfaf7;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s, border-color .2s;
+    }
+
+    .upload-label:hover {
+      background: #f4eee6;
+      border-color: var(--brown)
+    }
+
+    .file-input {
+      display: none
+    }
+
+    .upload-hint {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 8px
+    }
+
+    .upload-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .file-count {
+      color: var(--brown);
+      font-weight: 800
+    }
+
+    .preview-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 14px
+    }
+
+    .preview-item {
+      position: relative;
+      width: 82px;
+      height: 82px
+    }
+
+    .preview-item img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+    }
+
+    .remove-image {
+      position: absolute;
+      top: -8px;
+      left: -8px;
+      display: grid;
+      place-items: center;
+      width: 25px;
+      height: 25px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--danger);
+      font-size: 16px;
+      line-height: 1;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+    }
+
+    /* زر الإرسال */
+    .submit-review {
+      width: 100%;
+      margin-top: 23px;
+      padding: 14px;
+      border: 0;
+      border-radius: 12px;
+      color: #fff;
+      background: linear-gradient(120deg, var(--brown), var(--brown-dark));
+      font-size: 14px;
+      font-weight: 800;
+      box-shadow: 0 6px 15px rgba(81, 58, 43, .13);
+      transition: transform .2s, box-shadow .2s, opacity .2s;
+    }
+
+    .submit-review:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 9px 20px rgba(81, 58, 43, .2);
+    }
+
+    .submit-review:disabled {
+      opacity: .55;
+      cursor: not-allowed
+    }
+
+    /* حالات اكتمال التقييم */
+    .reviewed-message {
+      padding: 22px;
+      border-top: 1px solid var(--border);
+      background: #fbfdfb;
+      color: var(--success);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .reviewed-message strong {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 14px
+    }
+
+    .bottom-message {
+      display: none;
+      position: relative;
+      text-align: center;
+      padding: 85px 24px 32px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 21px;
+      margin-top: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .bottom-message h2 {
+      color: var(--brown-dark);
+      font-size: 23px;
+      margin: 0 0 8px
+    }
+
+    .bottom-message p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0
+    }
+
+    .success-mark {
+      position: absolute;
+      top: 24px;
+      right: 50%;
+      transform: translateX(50%);
+      display: grid;
+      place-items: center;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: #e9f2eb;
+      color: var(--success);
+      font-size: 25px;
+      font-weight: 800;
+    }
+
+    .store-return {
+      display: flex;
+      justify-content: center;
+      margin: 24px 0 8px
+    }
+
+    .return-store-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 230px;
+      padding: 13px 25px;
+      border: 1px solid var(--brown);
+      border-radius: 12px;
+      background: var(--brown);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      transition: background .2s, transform .2s;
+    }
+
+    .return-store-button:hover {
+      background: var(--brown-dark);
+      transform: translateY(-2px)
+    }
+
+    .footer {
+      text-align: center;
+      padding-top: 28px;
+      color: var(--muted);
+      font-size: 11px
+    }
+
+    .footer strong {
+      color: var(--brown);
+      letter-spacing: 2px
+    }
+
+    /* التحميل */
+    .loading {
+      text-align: center;
+      padding: 55px 15px;
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 3px solid #e8dfd4;
+      border-top-color: var(--brown);
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+      margin: 0 auto 13px;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @media(max-width:650px) {
+      .page {
+        width: calc(100% - 22px);
+        padding-top: 12px
+      }
+
+      .intro {
+        padding: 34px 16px 28px;
+        margin-top: 15px;
+        border-radius: 20px
+      }
+
+      .intro p {
+        font-size: 12px
+      }
+
+      .account-summary,
+      .history-section,
+      .progress-panel {
+        padding: 17px;
+        border-radius: 16px
+      }
+
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px
+      }
+
+      .summary-card {
+        padding: 13px 8px
+      }
+
+      .summary-card strong {
+        font-size: 22px
+      }
+
+      .product-top {
+        grid-template-columns: 112px minmax(0, 1fr);
+        gap: 14px;
+        padding: 15px
+      }
+
+      .product-image {
+        width: 112px;
+        height: 118px;
+        border-radius: 12px
+      }
+
+      .product-name {
+        font-size: 15px
+      }
+
+      .product-quantity {
+        font-size: 11px
+      }
+
+      .review-form {
+        padding: 17px
+      }
+
+      .star-button {
+        font-size: 34px
+      }
+
+      .bottom-message {
+        padding: 80px 17px 27px
+      }
+
+      .return-store-button {
+        width: 100%
+      }
+    }
+
+    @media(max-width:380px) {
+      .product-top {
+        grid-template-columns: 92px minmax(0, 1fr);
+        gap: 11px;
+        padding: 12px
+      }
+
+      .product-image {
+        width: 92px;
+        height: 105px
+      }
+
+      .product-name {
+        font-size: 14px
+      }
+
+      .stars {
+        gap: 6px
+      }
+
+      .star-button {
+        font-size: 30px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+
+    <header class="header">
+      <div class="brand">
+        <img id="brandLogo" class="brand-logo" alt="شعار IBR" hidden>
+        <div class="brand-name">IBR</div>
+        <div class="brand-subtitle">للأثاث الخشبي</div>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div class="intro-content">
+        <span class="intro-tag">✦ تجربتك تهمنا</span>
+        <h1>رأيك يصنع فرقًا</h1>
+        <p>
+          نأمل أن تكون منتجاتنا قد نالت إعجابك.
+          شاركنا تجربتك وساعدنا على تقديم الأفضل دائمًا.
+          رأيك يمنحنا فرصة لتطوير منتجاتنا وخدماتنا.
+        </p>
+        <div class="intro-decoration" aria-hidden="true">✦　✧　✦</div>
+      </div>
+    </section>
+
+    <div id="customerInfo" class="customer-info" hidden>
+      <span id="modeLabel">مرحبًا</span>
+      <strong id="customerName"></strong>
+      <span id="orderNumberWrap"> — رقم الطلب: </span>
+      <span class="order-number" id="orderNumber"></span>
+    </div>
+
+    <section id="accountSummary" class="account-summary" hidden aria-live="polite">
+      <div class="summary-heading">
+        <h2>ملخص تقييماتك</h2>
+        <p>نظرة شاملة على تقييمات المنتجات المسلّمة المرتبطة بحسابك</p>
+      </div>
+      <div class="summary-grid">
+        <div class="summary-card"><strong id="sumTotal">0</strong><span>منتج مسلّم</span></div>
+        <div class="summary-card"><strong id="sumReviewed">0</strong><span>تم تقييمه</span></div>
+        <div class="summary-card"><strong id="sumPending">0</strong><span>بانتظار تقييمك</span></div>
+        <div class="summary-card"><strong id="sumPublished">0</strong><span>تقييم منشور</span></div>
+        <div class="summary-card"><strong id="sumModeration">0</strong><span>قيد المراجعة</span></div>
+        <div class="summary-card"><strong id="sumRejected">0</strong><span>تقييم مرفوض</span></div>
+      </div>
+    </section>
+
+    <section id="reviewHistorySection" class="history-section" hidden>
+      <div class="section-heading">
+        <h2>سجل تقييماتك السابقة</h2>
+        <p>جميع تقييمات المنتجات التي أرسلتها من طلباتك المسلّمة</p>
+      </div>
+      <div id="reviewHistory" class="history-list"></div>
+    </section>
+
+    <section id="progressPanel" class="progress-panel" aria-live="polite">
+      <div class="progress-heading">
+        <span id="progressTitle">تقدم تقييم منتجاتك</span>
+        <span id="progressCount" class="progress-count">0 من 0</span>
+      </div>
+      <div id="progressTrack" class="progress-track" role="progressbar" aria-label="نسبة إكمال تقييم المنتجات"
+        aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <small id="progressCaption" class="progress-caption">ابدأ بتقييم منتجات طلبك</small>
+    </section>
+
+    <p class="privacy-note">
+      🔒 خصوصيتك تهمنا. تُراجع التقييمات من فريق IBR قبل نشرها،
+      ولن يظهر تقييمك للعامة قبل الموافقة عليه.
+    </p>
+
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+
+    <section id="loading" class="loading">
+      <div class="spinner"></div>
+      جارٍ تحميل منتجات طلبك...
+    </section>
+
+    <section id="productsList" class="products-list"></section>
+
+    <section id="bottomMessage" class="bottom-message">
+      <span class="success-mark" aria-hidden="true">✓</span>
+      <h2 id="bottomTitle">شكرًا لثقتك بنا</h2>
+      <p id="bottomText">نقدر وقتك ومشاركتك تجربتك مع IBR.</p>
+    </section>
+
+    <div class="store-return">
+      <a href="index.html" class="return-store-button">العودة إلى متجر IBR</a>
+    </div>
+
+    <footer class="footer">
+      <strong>IBR</strong> للأثاث الخشبي
+      <br>
+      صُنع بعناية ليضيف الجمال إلى مساحتك
+    </footer>
+
+  </main>
+
+  <script type="module">
+    import { createClient } from
+      "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+    const SUPABASE_URL = "https://edttlagqjrcqccxnbcej.supabase.co";
+    const SUPABASE_KEY = "sb_publishable_ZFylCAWI8yKbPG-sbOJg8g_Sviml6bh";
+
+    const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+    const REVIEW_PORTAL = "ibr-review-portal";
+    const SUBMIT_REVIEW = "ibr-submit-product-review";
+    const STORAGE_BUCKET = "ibr20-review-images";
+    const BRAND_LOGO_URL = "";
+
+    const token = new URLSearchParams(window.location.search).get("token");
+    const $ = id => document.getElementById(id);
+
+    if (BRAND_LOGO_URL) {
+      const logo = $("brandLogo");
+      logo.src = BRAND_LOGO_URL;
+      logo.hidden = false;
+      logo.addEventListener("error", () => { logo.hidden = true; });
+      $("brandLogo").nextElementSibling.hidden = true;
+    }
+
+    const state = {
+      mode: "invitation",
+      user: null,
+      customerName: "",
+      orderNumber: "",
+      orders: [],
+      products: [],
+      forms: new Map(),
+      summary: null
+    };
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+      })[char]);
+    }
+
+    function showNotice(message, type = "info") {
+      const notice = $("notice");
+      notice.textContent = message;
+      notice.className = `notice ${type}`;
+      notice.style.display = "block";
+    }
+    function hideNotice() {
+      $("notice").style.display = "none";
+      $("notice").textContent = "";
+    }
+    function showBottomMessage(title, message) {
+      $("bottomTitle").textContent = title;
+      $("bottomText").textContent = message;
+      $("bottomMessage").style.display = "block";
+    }
+    function formatReviewDate(value) {
+      if (!value) return "";
+      const date = new Date(value);
+      return Number.isNaN(date.getTime()) ? "" : date.toLocaleDateString("ar-SA");
+    }
+    function getReviewStatus(status) {
+      const value = String(status || "").toLowerCase();
+      if (["approved", "published", "public"].includes(value))
+        return { label: "منشور", className: "published" };
+      if (["rejected", "declined"].includes(value))
+        return { label: "مرفوض", className: "rejected" };
+      if (["pending", "under_review", "awaiting_moderation"].includes(value))
+        return { label: "قيد المراجعة", className: "pending" };
+      return { label: status || "تم الاستلام", className: "" };
+    }
+
+    function renderAccountSummary(summary = {}) {
+      const total = Number(summary.total_products ?? state.products.length) || 0;
+      const reviewed = Number(summary.reviewed_count ?? state.products.filter(p => p.already_reviewed).length) || 0;
+      const pending = Number(summary.pending_review_count ?? Math.max(0, total - reviewed)) || 0;
+      const published = Number(summary.published_count ?? 0) || 0;
+      const moderation = Number(summary.awaiting_moderation_count ?? 0) || 0;
+      const rejected = Number(summary.rejected_count ?? 0) || 0;
+
+      $("sumTotal").textContent = total.toLocaleString("ar-SA");
+      $("sumReviewed").textContent = reviewed.toLocaleString("ar-SA");
+      $("sumPending").textContent = pending.toLocaleString("ar-SA");
+      $("sumPublished").textContent = published.toLocaleString("ar-SA");
+      $("sumModeration").textContent = moderation.toLocaleString("ar-SA");
+      $("sumRejected").textContent = rejected.toLocaleString("ar-SA");
+      $("accountSummary").hidden = false;
+    }
+
+    function safeImageUrl(url) {
+      if (!url || typeof url !== "string") return "";
+      try {
+        const parsed = new URL(url);
+        return ["https:", "http:"].includes(parsed.protocol) ? parsed.href : "";
+      } catch {
+        return "";
+      }
+    }
+
+    function renderReviewHistory() {
+      const section = $("reviewHistorySection");
+      const container = $("reviewHistory");
+      const reviewedProducts = state.products.filter(p => p.already_reviewed && p.review);
+
+      if (state.mode !== "account") { section.hidden = true; return; }
+      section.hidden = false;
+
+      if (!reviewedProducts.length) {
+        container.innerHTML = '<div class="history-empty">لم ترسل تقييمات بعد. ستظهر تقييماتك هنا بعد إرسالها.</div>';
+        return;
+      }
+
+      container.innerHTML = reviewedProducts.map(product => {
+        const review = product.review || {};
+        const rating = Math.max(0, Math.min(5, Number(review.rating || 0)));
+        const status = getReviewStatus(review.status);
+        const imageUrls = Array.isArray(review.images)
+          ? review.images.map(item => typeof item === "string" ? item : item?.url).filter(Boolean)
+          : Array.isArray(review.image_urls) ? review.image_urls : [];
+
+        const imagesMarkup = imageUrls.map(url => {
+          const safe = safeImageUrl(url);
+          return safe ? `<img src="${escapeHTML(safe)}" alt="صورة مرفقة بالتقييم" loading="lazy">` : "";
+        }).join("");
+
+        return `
+      <article class="history-card">
+        <div class="history-card-head">
+          <div>
+            <div class="history-product">${escapeHTML(product.product_name || "منتج")}</div>
+            <div class="history-meta">الطلب: ${escapeHTML(product.order_number || "—")} · ${escapeHTML(formatReviewDate(review.created_at))}</div>
+          </div>
+          <div>
+            <div class="history-stars" aria-label="${rating} من 5 نجوم">${"★".repeat(rating)}${"☆".repeat(5 - rating)}</div>
+            <span class="review-status ${status.className}">${escapeHTML(status.label)}</span>
+          </div>
+        </div>
+        ${review.review_text ? `<p class="history-text">${escapeHTML(review.review_text)}</p>` : ""}
+        ${imagesMarkup ? `<div class="history-images">${imagesMarkup}</div>` : ""}
+      </article>
+    `;
+      }).join("");
+    }
+
+    function getImageMarkup(url) {
+      const safeUrl = safeImageUrl(url);
+      if (!safeUrl) {
+        return `<div class="product-image" style="display:grid;place-items:center;color:#a99a88;font-size:12px">صورة المنتج</div>`;
+      }
+      return `<img class="product-image" src="${escapeHTML(safeUrl)}" alt="صورة المنتج" loading="lazy">`;
+    }
+
+    function createProductCard(product) {
+      const card = document.createElement("article");
+      card.className = "product-card";
+      card.dataset.itemId = product.order_item_id;
+
+      const reviewed = product.already_reviewed;
+      card.innerHTML = `
+    <div class="product-top">
+      ${getImageMarkup(product.product_image_url)}
+      <div>
+        <h2 class="product-name">${escapeHTML(product.product_name)}</h2>
+        <div class="product-quantity">الكمية: ${Number(product.quantity) || 1}</div>
+        <span class="product-state ${reviewed ? "done" : ""}">
+          ${reviewed ? "✓ تم التقييم" : "بانتظار تقييمك"}
+        </span>
+      </div>
+    </div>
+    ${reviewed ? `
+      <div class="reviewed-message">
+        <strong>✓ سبق تقييم هذا المنتج</strong>
+        ${product.review?.rating ? `<div class="history-stars">${"★".repeat(Math.max(0, Math.min(5, Number(product.review.rating))))}${"☆".repeat(5 - Math.max(0, Math.min(5, Number(product.review.rating))))}</div>` : ""}
+        ${product.review?.status ? `<span class="review-status ${getReviewStatus(product.review.status).className}">${escapeHTML(getReviewStatus(product.review.status).label)}</span>` : ""}
+        ${product.review?.review_text ? `<p class="history-text">${escapeHTML(product.review.review_text)}</p>` : ""}
+      </div>`: createReviewFormMarkup(product.order_item_id)}
+  `;
+
+      if (!reviewed) {
+        state.forms.set(product.order_item_id, { rating: 0, files: [], submitting: false });
+        setupCardEvents(card, product.order_item_id);
+      }
+      return card;
+    }
+
+    function createReviewFormMarkup(itemId) {
+      return `
+    <div class="review-form">
+      <p class="field-title">كيف تقيّم هذا المنتج؟</p>
+      <div class="stars" data-stars="${itemId}" role="group" aria-label="اختر تقييمك">
+        ${[1, 2, 3, 4, 5].map(number => `
+          <button type="button" class="star-button" data-rating="${number}"
+            aria-label="${number} نجوم" aria-pressed="false" title="${number} نجوم">★</button>
+        `).join("")}
+      </div>
+      <p class="rating-description" data-rating-label aria-live="polite">اختر عدد النجوم الذي يعبر عن تجربتك</p>
+
+      <p class="field-title">شاركنا تجربتك (اختياري)</p>
+      <textarea class="review-text" maxlength="2000"
+        placeholder="اكتب رأيك عن جودة المنتج وتجربتك معه..."
+        data-review-text="${itemId}"></textarea>
+      <small class="review-text-counter" data-text-counter>0 / 2000</small>
+
+      <div class="upload-area">
+        <p class="field-title">أضف صورًا للمنتج (اختياري)</p>
+        <label class="upload-label">
+          <span>＋</span><span>اختيار الصور</span>
+          <input type="file" class="file-input"
+            accept="image/jpeg,image/png,image/webp" multiple data-files="${itemId}">
+        </label>
+        <small class="upload-hint">حتى 4 صور، بصيغة JPG أو PNG أو WEBP، وبحد أقصى 5 ميجابايت للصورة.</small>
+        <div class="upload-meta">
+          <span>يمكنك إرفاق صور توضح تجربتك</span>
+          <span class="file-count" data-file-count="${itemId}">0 / 4 صور</span>
+        </div>
+        <div class="preview-list" data-preview="${itemId}"></div>
+      </div>
+
+      <button type="button" class="submit-review" data-submit="${itemId}">إرسال التقييم</button>
+    </div>
+  `;
+    }
+
+    function setupCardEvents(card, itemId) {
+      const formState = state.forms.get(itemId);
+      const starContainer = card.querySelector("[data-stars]");
+
+      starContainer.addEventListener("click", event => {
+        const button = event.target.closest("[data-rating]");
+        if (!button) return;
+
+        formState.rating = Number(button.dataset.rating);
+        const labels = ["", "سيئ", "مقبول", "جيد", "جيد جدًا", "ممتاز"];
+
+        starContainer.querySelectorAll(".star-button").forEach(star => {
+          const value = Number(star.dataset.rating);
+          star.classList.toggle("active", value <= formState.rating);
+          star.setAttribute("aria-pressed", String(value === formState.rating));
+        });
+        card.querySelector("[data-rating-label]").textContent = labels[formState.rating];
+      });
+
+      const reviewTextarea = card.querySelector("[data-review-text]");
+      const textCounter = card.querySelector("[data-text-counter]");
+      reviewTextarea.addEventListener("input", () => {
+        textCounter.textContent = `${reviewTextarea.value.length} / 2000`;
+      });
+
+      const fileInput = card.querySelector("[data-files]");
+      fileInput.addEventListener("change", () => {
+        const selected = Array.from(fileInput.files || []);
+        const combined = [...formState.files, ...selected];
+
+        if (combined.length > 4) {
+          showNotice("الحد الأقصى هو 4 صور لكل تقييم.", "error");
+          fileInput.value = "";
+          return;
+        }
+
+        const invalidFile = combined.find(file =>
+          !["image/jpeg", "image/png", "image/webp"].includes(file.type) ||
+          file.size <= 0 || file.size > 5 * 1024 * 1024
+        );
+
+        if (invalidFile) {
+          showNotice("تأكد من أن الصور بصيغة JPG أو PNG أو WEBP وألا يتجاوز حجم كل صورة 5 ميجابايت.", "error");
+          fileInput.value = "";
+          return;
+        }
+
+        formState.files = combined;
+        fileInput.value = "";
+        renderPreviews(card, itemId);
+        hideNotice();
+      });
+
+      card.querySelector("[data-submit]").addEventListener("click", () => submitReview(card, itemId));
+    }
+
+    function renderPreviews(card, itemId) {
+      const container = card.querySelector("[data-preview]");
+      const formState = state.forms.get(itemId);
+
+      container.querySelectorAll("img[data-object-url]").forEach(oldImage => {
+        URL.revokeObjectURL(oldImage.dataset.objectUrl);
+      });
+      container.innerHTML = "";
+
+      const count = card.querySelector(`[data-file-count="${itemId}"]`);
+      if (count) count.textContent = `${formState.files.length} / 4 صور`;
+
+      formState.files.forEach((file, index) => {
+        const item = document.createElement("div");
+        item.className = "preview-item";
+
+        const image = document.createElement("img");
+        image.alt = "معاينة الصورة";
+        image.src = URL.createObjectURL(file);
+        image.dataset.objectUrl = image.src;
+
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "remove-image";
+        remove.textContent = "×";
+        remove.setAttribute("aria-label", "حذف الصورة");
+        remove.addEventListener("click", () => {
+          URL.revokeObjectURL(image.src);
+          formState.files.splice(index, 1);
+          renderPreviews(card, itemId);
+        });
+
+        item.append(image, remove);
+        container.appendChild(item);
+      });
+    }
+
+    async function callReviewFunction(action, data) {
+      const { data: result, error } = await supabase.functions.invoke(SUBMIT_REVIEW, {
+        body: { action, token, ...data }
+      });
+
+      if (error) {
+        console.error("Review function error:", error);
+        throw new Error("تعذر الاتصال بخدمة التقييم. حاول مرة أخرى.");
+      }
+      if (!result || result.error) {
+        throw new Error(result?.error || "حدث خطأ أثناء تنفيذ العملية.");
+      }
+      return result;
+    }
+
+    async function uploadReviewImages(itemId, files, orderId) {
+      if (!files.length) return [];
+
+      const uploadPreparation = await callReviewFunction("upload_urls", {
+        ...(state.mode === "account" ? { order_id: orderId } : {}),
+        order_item_id: itemId,
+        files: files.map(file => ({ type: file.type, size: file.size }))
+      });
+
+      if (!uploadPreparation.success ||
+        !Array.isArray(uploadPreparation.upload_urls) ||
+        uploadPreparation.upload_urls.length !== files.length) {
+        throw new Error("تعذر تجهيز رفع الصور.");
+      }
+
+      const uploadedPaths = [];
+      for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+        const upload = uploadPreparation.upload_urls[i];
+
+        const { error } = await supabase.storage.from(STORAGE_BUCKET).uploadToSignedUrl(
+          upload.path, upload.token, file,
+          { contentType: file.type, upsert: false }
+        );
+
+        if (error) {
+          console.error("Image upload failed:", error.message);
+          throw new Error("تعذر رفع إحدى الصور. حاول إرسال التقييم مرة أخرى.");
+        }
+        uploadedPaths.push(upload.path);
+      }
+      return uploadedPaths;
+    }
+
+    async function submitReview(card, itemId) {
+      const formState = state.forms.get(itemId);
+      if (!formState || formState.submitting) return;
+
+      if (!formState.rating) {
+        showNotice("يرجى اختيار عدد النجوم أولًا.", "error");
+        return;
+      }
+
+      const textInput = card.querySelector("[data-review-text]");
+      const reviewText = textInput.value.trim();
+      const button = card.querySelector("[data-submit]");
+
+      formState.submitting = true;
+      button.disabled = true;
+      button.textContent = "جارٍ إرسال تقييمك...";
+      hideNotice();
+
+      try {
+        const product = state.products.find(item => item.order_item_id === itemId);
+
+        if (state.mode === "account" && !product?.order_id) {
+          throw new Error("تعذر تحديد الطلب المرتبط بهذا المنتج. حدّث الصفحة وحاول مرة أخرى.");
+        }
+
+        const imagePaths = await uploadReviewImages(itemId, formState.files, product?.order_id);
+
+        const result = await callReviewFunction("submit", {
+          ...(state.mode === "account" ? { order_id: product.order_id } : {}),
+          order_item_id: itemId,
+          rating: formState.rating,
+          review_text: reviewText,
+          image_paths: imagePaths
+        });
+
+        if (result.already_reviewed) {
+          markProductReviewed(card, itemId);
+          showNotice("سبق إرسال تقييم لهذا المنتج.", "success");
+          return;
+        }
+        if (!result.success) throw new Error("لم يتم إرسال التقييم.");
+
+        if (state.mode === "account") {
+          await loadReviewPage({ quiet: true });
+        } else {
+          markProductReviewed(card, itemId);
+          updateCompletionState();
+        }
+
+        showNotice("شكرًا لك! تم إرسال تقييمك وهو بانتظار مراجعة فريق IBR.", "success");
+
+      } catch (error) {
+        console.error(error);
+        showNotice(error.message || "حدث خطأ أثناء إرسال التقييم.", "error");
+        formState.submitting = false;
+        button.disabled = false;
+        button.textContent = "إرسال التقييم";
+      }
+    }
+
+    function markProductReviewed(card, itemId) {
+      state.products = state.products.map(product =>
+        product.order_item_id === itemId ? { ...product, already_reviewed: true } : product
+      );
+
+      const product = state.products.find(item => item.order_item_id === itemId);
+      if (product) product.already_reviewed = true;
+
+      card.innerHTML = `
+    <div class="product-top">
+      ${getImageMarkup(product?.product_image_url)}
+      <div>
+        <h2 class="product-name">${escapeHTML(product?.product_name)}</h2>
+        <span class="product-state done">✓ تم التقييم</span>
+      </div>
+    </div>
+    <div class="reviewed-message">
+      <strong>✓ شكرًا لك</strong>
+      تم استلام تقييمك، وهو الآن بانتظار مراجعة الإدارة.
+    </div>
+  `;
+      updateCompletionState();
+    }
+
+    function updateProgress() {
+      const total = state.products.length;
+      const reviewed = state.products.filter(product => product.already_reviewed).length;
+      const percent = total ? Math.round(reviewed / total * 100) : 0;
+
+      $("progressPanel").style.display = total ? "block" : "none";
+      $("progressCount").textContent = `${reviewed} من ${total}`;
+      $("progressFill").style.width = `${percent}%`;
+      $("progressTrack").setAttribute("aria-valuenow", String(percent));
+
+      $("progressCaption").textContent = reviewed === total
+        ? (state.mode === "account" ? "اكتمل تقييم جميع المنتجات المسلّمة المرتبطة بحسابك" : "اكتمل تقييم جميع منتجات طلبك، شكرًا لمشاركتك")
+        : `أنجزت ${reviewed} من أصل ${total} منتجات. يتبقى ${total - reviewed}.`;
+    }
+
+    function updateCompletionState() {
+      updateProgress();
+      const allReviewed = state.products.length > 0 && state.products.every(product => product.already_reviewed);
+
+      if (allReviewed) {
+        showBottomMessage(
+          "شكرًا لك، اكتمل تقييم طلبك",
+          "نقدّر ثقتك بمتجر IBR. تم استلام تقييماتك وهي بانتظار مراجعة فريقنا قبل نشرها."
+        );
+      }
+    }
+
+    async function loadReviewPage(options = {}) {
+      const quiet = Boolean(options.quiet);
+
+      if (!quiet) {
+        $("loading").style.display = "block";
+        $("productsList").innerHTML = "";
+        $("reviewHistory").innerHTML = "";
+        $("accountSummary").hidden = true;
+        $("reviewHistorySection").hidden = true;
+        $("bottomMessage").style.display = "none";
+      }
+
+      state.mode = token ? "invitation" : "account";
+
+      try {
+        if (state.mode === "account") {
+          const { data: sessionData, error: sessionError } = await supabase.auth.getSession();
+          if (sessionError) throw sessionError;
+
+          const session = sessionData?.session || null;
+          if (!session?.access_token) {
+            throw new Error("يجب تسجيل الدخول إلى حسابك أولًا لعرض تقييماتك. سجّل الدخول ثم افتح صفحة تقييماتي مرة أخرى.");
+          }
+
+          const { data: userData, error: userError } = await supabase.auth.getUser();
+          if (userError || !userData?.user) {
+            throw new Error("تعذر التحقق من جلسة حسابك. سجّل الدخول مجددًا ثم حاول مرة أخرى.");
+          }
+          state.user = userData.user;
+        }
+
+        const { data, error } = await supabase.functions.invoke(REVIEW_PORTAL, {
+          body: token ? { token } : {}
+        });
+
+        if (error) {
+          console.error("Portal error:", error);
+          throw new Error("تعذر الاتصال بخدمة التقييم. تحقق من نشر آخر نسخة من ibr-review-portal.");
+        }
+
+        if (!data || !data.success) {
+          throw new Error(data?.error || (state.mode === "account"
+            ? "تعذر تحميل تقييمات حسابك."
+            : "رابط التقييم غير صالح أو منتهي."));
+        }
+
+        state.customerName = data.customer_name || data.customer?.name || "";
+        state.orderNumber = data.order_number || "";
+        state.orders = Array.isArray(data.orders) ? data.orders : [];
+        state.products = Array.isArray(data.products) ? data.products : [];
+        state.summary = data.summary || null;
+        state.forms.clear();
+
+        $("customerName").textContent = state.customerName;
+        $("orderNumber").textContent = state.orderNumber;
+        $("modeLabel").textContent = state.mode === "account" ? "مركز تقييمات الحساب — " : "مرحبًا ";
+        $("orderNumberWrap").hidden = state.mode === "account";
+        $("orderNumber").hidden = state.mode === "account";
+        $("customerInfo").hidden = false;
+        $("loading").style.display = "none";
+
+        if (state.mode === "account") {
+          renderAccountSummary(state.summary || {});
+          renderReviewHistory();
+        }
+
+        const productsToRender = state.mode === "account"
+          ? state.products.filter(product => !product.already_reviewed)
+          : state.products;
+
+        $("productsList").innerHTML = "";
+
+        if (!productsToRender.length) {
+          if (state.mode === "account") {
+            showNotice(state.products.length
+              ? "أكملت تقييم جميع المنتجات المسلّمة المرتبطة بحسابك. شكرًا لمشاركتنا تجربتك."
+              : "لا توجد طلبات مسلّمة مرتبطة بحسابك حاليًا. ستظهر المنتجات هنا بعد ربط طلباتك بحسابك.", "info");
+          } else {
+            showNotice("لا توجد منتجات متاحة للتقييم في هذا الطلب.", "info");
+          }
+        } else {
+          productsToRender.forEach(product => {
+            $("productsList").appendChild(createProductCard(product));
+          });
+          hideNotice();
+        }
+
+        updateProgress();
+
+        if (state.mode === "account") {
+          const pendingCount = state.products.filter(product => !product.already_reviewed).length;
+          if (!pendingCount && state.products.length) {
+            showBottomMessage(
+              "أحسنت! اكتملت تقييماتك",
+              "لقد قيّمت جميع المنتجات المسلّمة المرتبطة بحسابك. نقدر ثقتك بمتجر IBR."
+            );
+          }
+        } else if (data.already_completed) {
+          showBottomMessage(
+            "شكرًا لك، اكتمل تقييم طلبك",
+            "لقد أكملت تقييم جميع منتجات طلبك. نقدر ثقتك بمتجر IBR."
+          );
+        } else {
+          updateCompletionState();
+        }
+
+      } catch (error) {
+        console.error(error);
+        $("loading").style.display = "none";
+
+        if (!quiet) {
+          showNotice(error.message || "حدث خطأ أثناء تحميل صفحة التقييم.", "error");
+        } else {
+          throw error;
+        }
+      }
+    }
+
+    loadReviewPage();
+  </script>
+  <!-- IBR20 Analytics Engine -->
+  <script src="assets/js/ibr-analytics.js"></script>
+
+  <!-- IBR20 Analytics Consent -->
+  <script src="assets/js/ibr-analytics-consent.js"></script>
+
+</body>
+
+</html>

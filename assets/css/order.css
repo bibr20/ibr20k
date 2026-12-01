@@ -1,0 +1,727 @@
+
+/* =========================================
+   IBR20 - Order Page
+========================================= */
+
+.order-page {
+    min-height: 60vh;
+}
+
+.order-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    gap: 24px;
+    align-items: start;
+}
+
+.order-main {
+    display: grid;
+    gap: 22px;
+    min-width: 0;
+}
+
+.order-panel,
+.order-side-card {
+    padding: 24px;
+    border: 1px solid #e8dfd5;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(73, 48, 31, .045);
+}
+
+.order-panel h2 {
+    margin: 0 0 8px;
+    color: #49301f;
+    font-size: 21px;
+}
+
+.order-panel-description,
+.order-panel-heading p {
+    margin: 0;
+    color: #817366;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.order-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.order-edit-link {
+    flex-shrink: 0;
+    color: #68452e;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.order-edit-link:hover {
+    text-decoration: underline;
+}
+
+.order-message {
+    padding: 14px;
+    border-radius: 9px;
+    background: #f5f0e9;
+    color: #68452e;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.order-error {
+    margin-bottom: 14px;
+    background: #fff0ef;
+    color: #a52b25;
+}
+
+.order-empty {
+    padding: 25px 12px;
+    text-align: center;
+}
+
+.order-empty h3 {
+    margin: 0 0 8px;
+    color: #49301f;
+}
+
+.order-empty p {
+    margin: 0 0 18px;
+    color: #817366;
+    font-size: 14px;
+}
+
+.order-items {
+    display: grid;
+    gap: 13px;
+}
+
+.order-item {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr) auto;
+    gap: 15px;
+    align-items: center;
+    padding: 13px;
+    border: 1px solid #eee7df;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.order-item-image {
+    width: 92px;
+    height: 92px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #f5f0e9;
+}
+
+.order-item-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.order-item-name {
+    margin: 0 0 7px;
+    color: #49301f;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.order-item-quantity {
+    margin: 0;
+    color: #817366;
+    font-size: 13px;
+}
+
+.order-item-price {
+    text-align: left;
+    white-space: nowrap;
+    color: #68452e;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.order-item-old-price {
+    display: block;
+    margin-bottom: 4px;
+    color: #9b9188;
+    font-size: 12px;
+    font-weight: 400;
+    text-decoration: line-through;
+}
+
+.order-totals {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #eee7df;
+}
+
+.order-total-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #75685e;
+    font-size: 14px;
+}
+
+.order-total-row strong {
+    color: #49301f;
+    font-weight: 700;
+}
+
+.order-discount-row strong {
+    color: #287a3b;
+}
+
+.order-grand-total {
+    margin-top: 5px;
+    padding-top: 14px;
+    border-top: 1px dashed #ded2c6;
+    color: #49301f;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.order-grand-total strong {
+    color: #68452e;
+    font-size: 20px;
+}
+
+.order-shipping-note {
+    margin: 3px 0 0;
+    color: #817366;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.order-form {
+    margin-top: 22px;
+}
+
+.order-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.order-fields .field {
+    min-width: 0;
+}
+
+.order-fields .field.full {
+    grid-column: 1 / -1;
+}
+
+.order-fields label {
+    display: block;
+    margin-bottom: 8px;
+    color: #49372a;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.order-fields input,
+.order-fields textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 13px;
+    border: 1px solid #ded4ca;
+    border-radius: 9px;
+    outline: none;
+    background: #fff;
+    color: #49301f;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.order-fields input {
+    min-height: 46px;
+}
+
+.order-fields textarea {
+    min-height: 105px;
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.order-fields input:focus,
+.order-fields textarea:focus {
+    border-color: #9c795d;
+    box-shadow: 0 0 0 3px rgba(104, 69, 46, .09);
+}
+
+.order-payment {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 22px;
+    padding: 15px;
+    border: 1px solid #e8dfd5;
+    border-radius: 11px;
+    background: #faf8f5;
+}
+
+.order-payment-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eee5dc;
+    color: #68452e;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.order-payment strong {
+    display: block;
+    color: #49301f;
+    font-size: 14px;
+}
+
+.order-payment p {
+    margin: 4px 0 0;
+    color: #817366;
+    font-size: 12px;
+}
+
+.order-consent {
+    margin-top: 18px;
+    color: #817366;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.order-consent p {
+    margin: 0;
+}
+
+.order-submit {
+    width: 100%;
+    min-height: 49px;
+    margin-top: 18px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.order-submit:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.order-secure-note {
+    margin: 10px 0 0;
+    color: #817366;
+    font-size: 11px;
+    text-align: center;
+}
+
+.order-side {
+    display: grid;
+    gap: 16px;
+    position: sticky;
+    top: 100px;
+}
+
+.order-side-card h3 {
+    margin: 0 0 16px;
+    color: #49301f;
+    font-size: 16px;
+}
+
+.order-side-card > p {
+    margin: 0 0 15px;
+    color: #817366;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.order-steps {
+    display: grid;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: order-step;
+}
+
+.order-steps li {
+    position: relative;
+    padding-right: 39px;
+    counter-increment: order-step;
+}
+
+.order-steps li::before {
+    content: counter(order-step);
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 27px;
+    height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f0e8df;
+    color: #68452e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.order-steps strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #49301f;
+    font-size: 13px;
+}
+
+.order-steps span {
+    display: block;
+    color: #817366;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.order-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 43px;
+    border: 1px solid #b99b80;
+    border-radius: 9px;
+    color: #68452e;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s;
+}
+
+.order-whatsapp:hover {
+    background: #f5efe9;
+}
+
+.order-side-links {
+    display: grid;
+    gap: 12px;
+    padding: 5px 3px;
+}
+
+.order-side-links a {
+    color: #68452e;
+    font-size: 12px;
+    line-height: 1.8;
+    text-decoration: none;
+}
+
+.order-side-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .order-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .order-side {
+        position: static;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .order-side-links {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    .order-panel,
+    .order-side-card {
+        padding: 17px;
+    }
+
+    .order-panel h2 {
+        font-size: 18px;
+    }
+
+    .order-fields {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .order-fields .field.full {
+        grid-column: auto;
+    }
+
+    .order-item {
+        grid-template-columns: 76px minmax(0, 1fr);
+        gap: 11px;
+        padding: 10px;
+    }
+
+    .order-item-image {
+        width: 76px;
+        height: 76px;
+    }
+
+    .order-item-price {
+        grid-column: 2;
+        text-align: right;
+    }
+
+    .order-side {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .order-side-links {
+        grid-column: auto;
+    }
+
+    .order-panel-heading {
+        align-items: flex-start;
+    }
+}
+
+/* عناصر الثقة في صفحة إتمام الطلب */
+.order-trust {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.order-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 14px;
+    border: 1px solid #e8dfd5;
+    border-radius: 13px;
+    background: #fbf8f3;
+}
+
+.order-trust-icon {
+    flex-shrink: 0;
+    font-size: 27px;
+}
+
+.order-trust-item strong {
+    display: block;
+    color: #49301f;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.order-trust-item p {
+    margin: 4px 0 0;
+    color: #817366;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .order-trust {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .order-trust-item {
+        padding: 13px;
+    }
+}
+
+/* =========================================
+   بطاقات الثقة
+========================================= */
+
+.order-trust {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin: 0 0 26px;
+}
+
+.order-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 17px 15px;
+    border: 1px solid #e8dfd5;
+    border-radius: 13px;
+    background: #fbf8f3;
+}
+
+.order-trust-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #f1e9e0;
+    font-size: 23px;
+}
+
+.order-trust-item strong {
+    display: block;
+    color: #49301f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.order-trust-item p {
+    margin: 3px 0 0;
+    color: #817366;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   بطاقة طريقة الدفع
+========================================= */
+
+.order-payment {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 22px;
+    padding: 19px;
+    border: 1px solid #e4d6c8;
+    border-radius: 13px;
+    background: #fbf8f3;
+}
+
+.order-payment-icon {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #efe5da;
+    color: #68452e;
+}
+
+.order-payment-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.order-payment-content {
+    min-width: 0;
+}
+
+.order-payment-label {
+    display: block;
+    margin-bottom: 4px;
+    color: #817366;
+    font-size: 12px;
+}
+
+.order-payment-content strong {
+    display: block;
+    color: #49301f;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.order-payment-content p {
+    margin: 5px 0 0;
+    color: #75685e;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+@media (max-width: 760px) {
+    .order-trust {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .order-trust-item {
+        padding: 13px;
+    }
+
+    .order-payment {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .order-payment {
+        gap: 10px;
+    }
+
+    .order-payment-icon {
+        flex-basis: 40px;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+.order-trust-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.order-trust {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.order-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px 15px;
+    border: 1px solid #e8dfd5;
+    border-radius: 13px;
+    background: #fbf8f3;
+}
+
+.order-trust-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #f1e9e0;
+    font-size: 23px;
+}
+
+.order-trust-item strong {
+    display: block;
+    color: #49301f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.order-trust-item p {
+    margin: 3px 0 0;
+    color: #817366;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .order-trust {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}

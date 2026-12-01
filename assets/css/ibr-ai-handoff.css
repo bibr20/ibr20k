@@ -1,0 +1,23 @@
+/* IBR AI 2.2.0 — staff handoff suggestion (additive, RTL-friendly). */
+.ai-message-handoff .ai-message-bubble {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+}
+
+.ai-handoff-link {
+    display: inline-block;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid currentColor;
+    font-weight: 600;
+    text-decoration: none;
+    color: inherit;
+}
+
+.ai-handoff-link:hover,
+.ai-handoff-link:focus-visible {
+    text-decoration: underline;
+    outline-offset: 2px;
+}

@@ -1,0 +1,2974 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e8">
+
+    <title>حسابي IBR20 | للأثاث الخشبي</title>
+
+    <meta name="description" content="إدارة حسابك ومتابعة طلباتك في متجر IBR للأثاث الخشبي.">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="assets/js/ibr-sentry.js"></script>
+
+    <style>
+        /* =========================================
+           IBR CUSTOMER ACCOUNT
+        ========================================= */
+
+        :root {
+
+            --account-ink: #30251d;
+            --account-brown: #68452e;
+            --account-brown2: #8b6548;
+            --account-sand: #f4eee5;
+            --account-cream: #fffaf4;
+            --account-line: #e4d8ca;
+            --account-muted: #88796b;
+            --account-green: #276749;
+            --account-red: #b42318;
+
+        }
+
+
+        .account-page {
+
+            min-height: 100vh;
+            background: var(--account-sand);
+            color: var(--account-ink);
+            font-family: 'Almarai', sans-serif;
+            padding: 30px 18px 60px;
+
+        }
+
+
+        .account-container {
+
+            max-width: 1180px;
+            margin: 0 auto;
+
+        }
+
+
+        /* رأس الصفحة */
+
+        .account-topbar {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 30px;
+
+        }
+
+
+        .account-logo {
+
+            color: var(--account-brown);
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: 2px;
+
+        }
+
+
+        .account-top-links {
+
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+        }
+
+
+        .account-top-links a {
+
+            color: var(--account-brown);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+
+        }
+
+
+        .account-top-links a:hover {
+
+            color: var(--account-brown2);
+
+        }
+
+
+        /* الترحيب */
+
+        .account-welcome {
+
+            background:
+                linear-gradient(120deg,
+                    #68452e,
+                    #8b6548);
+
+            color: white;
+            padding: 34px 38px;
+            border-radius: 19px;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+
+        }
+
+
+        .account-welcome::after {
+
+            content: "";
+            position: absolute;
+            width: 230px;
+            height: 230px;
+            border: 1px solid rgba(255, 255, 255, .15);
+            border-radius: 50%;
+            left: -65px;
+            top: -110px;
+
+        }
+
+
+        .account-welcome-content {
+
+            position: relative;
+            z-index: 1;
+
+        }
+
+
+        .account-welcome small {
+
+            color: rgba(255, 255, 255, .75);
+            font-size: 12px;
+
+        }
+
+
+        .account-welcome h1 {
+
+            font-size: 26px;
+            margin: 12px 0;
+            font-weight: 800;
+
+        }
+
+
+        .account-welcome p {
+
+            font-size: 13px;
+            color: rgba(255, 255, 255, .8);
+            margin: 0;
+            line-height: 2;
+
+        }
+
+
+        /* التخطيط */
+
+        .account-layout {
+
+            display: grid;
+            grid-template-columns: 275px minmax(0, 1fr);
+            gap: 22px;
+            align-items: start;
+
+        }
+
+
+        /* القائمة الجانبية */
+
+        .account-sidebar {
+
+            background: var(--account-cream);
+            border: 1px solid var(--account-line);
+            border-radius: 17px;
+            padding: 22px;
+
+        }
+
+
+        .account-sidebar-title {
+
+            font-size: 15px;
+            font-weight: 800;
+            margin: 0 0 20px;
+
+        }
+
+
+        .account-user-card {
+
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--account-line);
+            margin-bottom: 18px;
+
+        }
+
+
+        .account-avatar {
+
+            width: 48px;
+            height: 48px;
+            border-radius: 15px;
+            background: var(--account-sand);
+            color: var(--account-brown);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 21px;
+            font-weight: 800;
+            flex-shrink: 0;
+
+        }
+
+
+        .account-user-info {
+
+            min-width: 0;
+
+        }
+
+
+        .account-user-info strong {
+
+            display: block;
+            font-size: 12px;
+            margin-bottom: 6px;
+            overflow-wrap: anywhere;
+
+        }
+
+
+        .account-user-info span {
+
+            display: block;
+            font-size: 10px;
+            color: var(--account-muted);
+            overflow-wrap: anywhere;
+
+        }
+
+
+        .account-menu {
+
+            display: grid;
+            gap: 7px;
+
+        }
+
+
+        .account-menu button,
+        .account-menu a {
+
+            width: 100%;
+            min-height: 45px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 13px;
+            border: 0;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--account-muted);
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            text-align: right;
+            cursor: pointer;
+            transition: .2s;
+            box-sizing: border-box;
+
+        }
+
+
+        .account-menu button:hover,
+        .account-menu a:hover,
+        .account-menu .active {
+
+            background: var(--account-sand);
+            color: var(--account-brown);
+
+        }
+
+
+        .account-menu .logout-button {
+
+            color: var(--account-red);
+            margin-top: 8px;
+
+        }
+
+
+        .account-menu .logout-button:hover {
+
+            background: #fff0ef;
+
+        }
+
+
+        /* المحتوى */
+
+        .account-main {
+
+            min-width: 0;
+
+        }
+
+
+        .account-section {
+
+            background: var(--account-cream);
+            border: 1px solid var(--account-line);
+            border-radius: 17px;
+            padding: 25px;
+            margin-bottom: 20px;
+
+        }
+
+
+        .account-section-header {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 22px;
+
+        }
+
+
+        .account-section-header h2 {
+
+            font-size: 17px;
+            margin: 0;
+            font-weight: 800;
+
+        }
+
+
+        .account-section-header p {
+
+            color: var(--account-muted);
+            font-size: 11px;
+            margin: 7px 0 0;
+
+        }
+
+
+        .account-section-badge {
+
+            background: var(--account-sand);
+            color: var(--account-brown);
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 10px;
+            font-weight: 700;
+            white-space: nowrap;
+
+        }
+
+
+        /* بيانات الحساب */
+
+        .account-profile-grid {
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 17px;
+
+        }
+
+
+        .account-field {
+
+            min-width: 0;
+
+        }
+
+
+        .account-field label {
+
+            display: block;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 9px;
+
+        }
+
+
+        .account-field input {
+
+            width: 100%;
+            height: 46px;
+            padding: 0 13px;
+            border: 1px solid var(--account-line);
+            border-radius: 10px;
+            background: #fff;
+            font-family: inherit;
+            font-size: 12px;
+            color: var(--account-ink);
+            outline: none;
+            box-sizing: border-box;
+
+        }
+
+
+        .account-field input:focus {
+
+            border-color: var(--account-brown2);
+            box-shadow: 0 0 0 3px rgba(139, 101, 72, .08);
+
+        }
+
+
+        .account-field input:disabled {
+
+            background: #f8f5f0;
+            color: var(--account-muted);
+            cursor: not-allowed;
+
+        }
+
+
+        .account-field small {
+
+            display: block;
+            color: var(--account-muted);
+            font-size: 10px;
+            line-height: 1.8;
+            margin-top: 7px;
+
+        }
+
+
+        /* الأزرار */
+
+        .account-actions {
+
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+
+        }
+
+
+        .account-primary-button,
+        .account-secondary-button {
+
+            min-height: 43px;
+            border-radius: 10px;
+            padding: 0 18px;
+            font-family: inherit;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .2s;
+
+        }
+
+
+        .account-primary-button {
+
+            background: var(--account-brown);
+            color: white;
+            border: 1px solid var(--account-brown);
+
+        }
+
+
+        .account-primary-button:hover {
+
+            background: var(--account-brown2);
+
+        }
+
+
+        .account-secondary-button {
+
+            background: white;
+            color: var(--account-brown);
+            border: 1px solid var(--account-line);
+
+        }
+
+
+        .account-secondary-button:hover {
+
+            background: var(--account-sand);
+
+        }
+
+
+        button:disabled {
+
+            opacity: .6;
+            cursor: wait;
+
+        }
+
+
+        /* الرسائل */
+
+        .account-alert {
+
+            display: none;
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-size: 11px;
+            line-height: 1.9;
+            margin-bottom: 17px;
+
+        }
+
+
+        .account-alert.show {
+
+            display: block;
+
+        }
+
+
+        .account-alert.success {
+
+            background: #eaf5ee;
+            color: var(--account-green);
+            border: 1px solid #cce7d5;
+
+        }
+
+
+        .account-alert.error {
+
+            background: #fff0ef;
+            color: var(--account-red);
+            border: 1px solid #f5ceca;
+
+        }
+
+
+        .account-alert.info {
+
+            background: var(--account-sand);
+            color: var(--account-brown);
+            border: 1px solid var(--account-line);
+
+        }
+
+
+        /* الطلبات */
+
+        .account-orders-list {
+
+            display: grid;
+            gap: 13px;
+
+        }
+
+
+        .account-order-card {
+
+            border: 1px solid var(--account-line);
+            border-radius: 13px;
+            padding: 17px;
+            background: white;
+
+        }
+
+
+        .account-order-header {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+
+        }
+
+
+        .account-order-number {
+
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--account-brown);
+
+        }
+
+
+        .account-order-date {
+
+            display: block;
+            color: var(--account-muted);
+            font-size: 10px;
+            margin-top: 6px;
+
+        }
+
+
+        .account-order-status {
+
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            padding: 7px 11px;
+            font-size: 10px;
+            font-weight: 700;
+            background: var(--account-sand);
+            color: var(--account-brown);
+
+        }
+
+
+        .account-order-status.success {
+
+            background: #eaf5ee;
+            color: var(--account-green);
+
+        }
+
+
+        .account-order-status.danger {
+
+            background: #fff0ef;
+            color: var(--account-red);
+
+        }
+
+
+        .account-order-products {
+
+            display: grid;
+            gap: 9px;
+            margin: 13px 0;
+
+        }
+
+
+        .account-order-product {
+
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 9px;
+            background: #fcfaf7;
+            border-radius: 9px;
+
+        }
+
+
+        .account-order-product img {
+
+            width: 55px;
+            height: 55px;
+            object-fit: cover;
+            border-radius: 8px;
+            background: var(--account-sand);
+            flex-shrink: 0;
+
+        }
+
+
+        .account-order-product-info {
+
+            min-width: 0;
+
+        }
+
+
+        .account-order-product-info strong {
+
+            display: block;
+            font-size: 11px;
+            margin-bottom: 6px;
+            overflow-wrap: anywhere;
+
+        }
+
+
+        .account-order-product-info span {
+
+            color: var(--account-muted);
+            font-size: 10px;
+
+        }
+
+
+        .account-order-total {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            border-top: 1px solid var(--account-line);
+            padding-top: 13px;
+            margin-top: 13px;
+
+        }
+
+
+        .account-order-total span {
+
+            color: var(--account-muted);
+            font-size: 11px;
+
+        }
+
+
+        .account-order-total strong {
+
+            color: var(--account-brown);
+            font-size: 15px;
+
+        }
+
+
+        /* =========================================
+        استفسارات العميل
+        ========================================= */
+
+        .account-inquiries-list {
+            display: grid;
+            gap: 14px;
+        }
+
+        .account-inquiry-card {
+            background: #fff;
+            border: 1px solid var(--account-line);
+            border-radius: 13px;
+            padding: 18px;
+        }
+
+        .account-inquiry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .account-inquiry-number {
+            color: var(--account-brown);
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .account-inquiry-date {
+            display: block;
+            color: var(--account-muted);
+            font-size: 10px;
+            margin-top: 6px;
+        }
+
+        .account-inquiry-status {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 7px 12px;
+            border-radius: 20px;
+            background: var(--account-sand);
+            color: var(--account-brown);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .account-inquiry-status.success {
+            background: #eaf5ee;
+            color: var(--account-green);
+        }
+
+        .account-inquiry-status.danger {
+            background: #fff0ef;
+            color: var(--account-red);
+        }
+
+        .account-inquiry-subject {
+            font-size: 13px;
+            font-weight: 800;
+            margin: 12px 0;
+        }
+
+        .account-inquiry-product {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px;
+            background: #fcfaf7;
+            border-radius: 10px;
+            margin: 12px 0;
+        }
+
+        .account-inquiry-product img {
+            width: 58px;
+            height: 58px;
+            object-fit: cover;
+            border-radius: 8px;
+            background: var(--account-sand);
+        }
+
+        .account-inquiry-product strong {
+            font-size: 11px;
+        }
+
+        .account-inquiry-product span {
+            display: block;
+            color: var(--account-muted);
+            font-size: 10px;
+            margin-top: 5px;
+        }
+
+        .account-inquiry-message {
+            background: #fcfaf7;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 12px;
+        }
+
+        .account-inquiry-message strong {
+            display: block;
+            color: var(--account-brown);
+            font-size: 11px;
+            margin-bottom: 9px;
+        }
+
+        .account-inquiry-message p {
+            color: var(--account-ink);
+            font-size: 12px;
+            line-height: 2;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            margin: 0;
+        }
+
+        .account-inquiry-reply {
+            background: #edf6ef;
+            border: 1px solid #d4e9d9;
+            border-radius: 10px;
+            padding: 14px;
+            margin-top: 13px;
+        }
+
+        .account-inquiry-reply strong {
+            display: block;
+            color: var(--account-green);
+            font-size: 11px;
+            margin-bottom: 9px;
+        }
+
+        .account-inquiry-reply p {
+            color: #244b35;
+            font-size: 12px;
+            line-height: 2;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            margin: 0;
+        }
+
+        @media (max-width: 550px) {
+            .account-inquiry-card {
+                padding: 14px;
+            }
+
+            .account-inquiry-header {
+                flex-direction: column;
+            }
+        }
+
+
+        /* حالات فارغة وتحميل */
+
+        .account-empty {
+
+            padding: 40px 15px;
+            text-align: center;
+            border: 1px dashed var(--account-line);
+            border-radius: 12px;
+            background: #fff;
+
+        }
+
+
+        .account-empty-icon {
+
+            font-size: 32px;
+            margin-bottom: 13px;
+            color: var(--account-brown2);
+
+        }
+
+
+        .account-empty h3 {
+
+            font-size: 14px;
+            margin: 0 0 9px;
+
+        }
+
+
+        .account-empty p {
+
+            font-size: 11px;
+            color: var(--account-muted);
+            line-height: 1.9;
+            margin: 0 0 18px;
+
+        }
+
+
+        .account-loading {
+
+            padding: 30px;
+            text-align: center;
+            color: var(--account-muted);
+            font-size: 12px;
+
+        }
+
+
+        /* روابط الخدمات */
+
+        .account-shortcuts {
+
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+
+        }
+
+
+        .account-shortcut {
+
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 17px;
+            background: white;
+            border: 1px solid var(--account-line);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--account-ink);
+            transition: .2s;
+
+        }
+
+
+        .account-shortcut:hover {
+
+            border-color: var(--account-brown2);
+            transform: translateY(-2px);
+
+        }
+
+
+        .account-shortcut-icon {
+
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 11px;
+            background: var(--account-sand);
+            color: var(--account-brown);
+            font-size: 18px;
+            flex-shrink: 0;
+
+        }
+
+
+        .account-shortcut strong {
+
+            display: block;
+            font-size: 11px;
+            margin-bottom: 5px;
+
+        }
+
+
+        .account-shortcut span {
+
+            color: var(--account-muted);
+            font-size: 10px;
+
+        }
+
+
+        /* التذييل */
+
+        .account-footer {
+
+            text-align: center;
+            color: var(--account-muted);
+            font-size: 11px;
+            padding: 28px 10px 0;
+
+        }
+
+
+        @media (max-width: 850px) {
+
+            .account-layout {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .account-sidebar {
+
+                padding: 17px;
+
+            }
+
+            .account-menu {
+
+                grid-template-columns: repeat(2, 1fr);
+
+            }
+
+            .account-menu .logout-button {
+
+                margin-top: 0;
+
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .account-page {
+
+                padding: 20px 12px 40px;
+
+            }
+
+            .account-topbar {
+
+                margin-bottom: 20px;
+
+            }
+
+            .account-logo {
+
+                font-size: 24px;
+
+            }
+
+            .account-top-links {
+
+                gap: 10px;
+
+            }
+
+            .account-top-links a {
+
+                font-size: 10px;
+
+            }
+
+            .account-welcome {
+
+                padding: 25px 21px;
+                border-radius: 14px;
+
+            }
+
+            .account-welcome h1 {
+
+                font-size: 21px;
+
+            }
+
+            .account-section {
+
+                padding: 18px;
+                border-radius: 13px;
+
+            }
+
+            .account-profile-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .account-menu {
+
+                grid-template-columns: 1fr 1fr;
+
+            }
+
+            .account-shortcuts {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .account-order-header {
+
+                align-items: flex-start;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <main class="account-page">
+
+        <div class="account-container">
+
+
+            <!-- =====================================
+             رأس الصفحة
+        ====================================== -->
+
+            <header class="account-topbar">
+
+                <a href="index.html" class="account-logo">
+                    IBR
+                </a>
+
+                <div class="account-top-links">
+
+                    <a href="index.html">
+                        الرئيسية
+                    </a>
+
+                    <a href="products.html">
+                        المنتجات
+                    </a>
+
+                    <a href="cart.html">
+                        السلة
+                    </a>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =====================================
+             الترحيب
+        ====================================== -->
+
+            <section class="account-welcome">
+
+                <div class="account-welcome-content">
+
+                    <small>
+                        المساحة الشخصية لعملاء IBR
+                    </small>
+
+                    <h1>
+                        أهلاً بك،
+                        <span id="welcomeName">عميلنا العزيز</span>
+                    </h1>
+
+                    <p>
+                        من هنا يمكنك إدارة حسابك ومتابعة طلباتك
+                        والعودة إلى منتجاتك المفضلة.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+             التنبيهات العامة
+        ====================================== -->
+
+            <div id="accountGlobalAlert" class="account-alert" role="status" aria-live="polite">
+            </div>
+
+
+
+            <!-- =====================================
+             التخطيط الرئيسي
+        ====================================== -->
+
+            <div class="account-layout">
+
+
+
+                <!-- =====================================
+                 القائمة الجانبية
+            ====================================== -->
+
+                <aside class="account-sidebar">
+
+                    <h2 class="account-sidebar-title">
+                        حسابي الشخصي
+                    </h2>
+
+
+                    <div class="account-user-card">
+
+                        <div class="account-avatar" id="accountAvatar">
+
+                            I
+
+                        </div>
+
+
+                        <div class="account-user-info">
+
+                            <strong id="sidebarUserName">
+                                جارٍ التحميل...
+                            </strong>
+
+                            <span id="sidebarUserEmail">
+                                ...
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <nav class="account-menu">
+
+                        <button type="button" class="active" data-account-section="profile">
+
+                            <span>◉</span>
+                            بيانات الحساب
+
+                        </button>
+
+
+                        <button type="button" data-account-section="orders">
+
+                            <span>▤</span>
+                            طلباتي
+
+                        </button>
+
+
+                        <a href="review.html">
+                            <span>★</span>
+                            تقييماتي
+                        </a>
+
+
+                        <button type="button" data-account-section="inquiries">
+
+                            <span>✉</span>
+                            استفساراتي
+
+                        </button>
+
+                        <a href="wishlist.html">
+
+                            <span>♡</span>
+                            المنتجات المحفوظة
+
+                        </a>
+
+
+                        <a href="products.html">
+
+                            <span>⌕</span>
+                            تصفح المنتجات
+
+                        </a>
+
+
+                        <a href="cart.html">
+
+                            <span>🛒</span>
+                            سلة المشتريات
+
+                        </a>
+                        
+                        <a href="ibr-ai.html">
+                            مساعد IBR
+                        </a>
+
+                        <button type="button" class="logout-button" id="logoutButton">
+
+                            <span>↪</span>
+                            تسجيل الخروج
+
+                        </button>
+
+                    </nav>
+
+                </aside>
+
+
+
+                <!-- =====================================
+                 المحتوى الرئيسي
+            ====================================== -->
+
+                <div class="account-main">
+
+
+
+                    <!-- =====================================
+                     بيانات الحساب
+                ====================================== -->
+
+                    <section class="account-section" id="profileSection">
+
+                        <div class="account-section-header">
+
+                            <div>
+
+                                <h2>
+                                    بيانات حسابي
+                                </h2>
+
+                                <p>
+                                    يمكنك تحديث اسمك المرتبط بحسابك.
+                                </p>
+
+                            </div>
+
+                            <span class="account-section-badge">
+                                الملف الشخصي
+                            </span>
+
+                        </div>
+
+
+                        <div id="profileAlert" class="account-alert" role="status">
+                        </div>
+
+
+                        <form id="profileForm">
+
+                            <div class="account-profile-grid">
+
+
+                                <div class="account-field">
+
+                                    <label for="profileName">
+                                        الاسم الكامل
+                                    </label>
+
+                                    <input type="text" id="profileName" name="fullName" placeholder="اسمك الكامل"
+                                        minlength="2" required>
+
+                                </div>
+
+
+                                <div class="account-field">
+
+                                    <label for="profileEmail">
+                                        البريد الإلكتروني
+                                    </label>
+
+                                    <input type="email" id="profileEmail" disabled readonly>
+
+                                    <small>
+                                        البريد الإلكتروني مرتبط بحساب المصادقة.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="account-field">
+
+                                    <label for="profileCreated">
+                                        تاريخ إنشاء الحساب
+                                    </label>
+
+                                    <input type="text" id="profileCreated" disabled readonly>
+
+                                </div>
+
+
+                                <div class="account-field">
+
+                                    <label for="profileUserId">
+                                        رقم الحساب
+                                    </label>
+
+                                    <input type="text" id="profileUserId" disabled readonly>
+
+                                    <small>
+                                        معرّف تقني للحساب.
+                                    </small>
+
+                                </div>
+
+
+                            </div>
+
+
+                            <div class="account-actions">
+
+                                <button type="submit" class="account-primary-button" id="saveProfileButton">
+
+                                    حفظ التعديلات
+
+                                </button>
+
+                                <button type="button" class="account-secondary-button" id="refreshAccountButton">
+
+                                    تحديث البيانات
+
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </section>
+
+
+
+                    <!-- =====================================
+                     الطلبات
+                ====================================== -->
+
+                    <section class="account-section" id="ordersSection" hidden>
+
+                        <div class="account-section-header">
+
+                            <div>
+
+                                <h2>
+                                    طلباتي
+                                </h2>
+
+                                <p>
+                                    تابع طلباتك السابقة والحالية.
+                                </p>
+
+                            </div>
+
+                            <span class="account-section-badge" id="ordersCount">
+
+                                0 طلب
+
+                            </span>
+
+                        </div>
+
+
+                        <div id="ordersAlert" class="account-alert" role="status">
+                        </div>
+
+
+                        <div id="ordersContainer" class="account-orders-list">
+
+                            <div class="account-loading">
+                                جارٍ تحميل طلباتك...
+                            </div>
+
+                        </div>
+
+
+                        <div class="account-actions">
+
+                            <button type="button" class="account-secondary-button" id="refreshOrdersButton">
+
+                                تحديث الطلبات
+
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- =====================================
+                    استفسارات العميل
+                    ====================================== -->
+
+                    <section class="account-section" id="inquiriesSection" hidden>
+
+                        <div class="account-section-header">
+
+                            <div>
+                                <h2>استفساراتي</h2>
+
+                                <p>
+                                    تابع استفساراتك والردود الواردة من فريق IBR.
+                                </p>
+                            </div>
+
+                            <span class="account-section-badge" id="inquiriesCount">
+
+                                0 استفسار
+
+                            </span>
+
+                        </div>
+
+                        <div id="inquiriesAlert" class="account-alert" role="status" aria-live="polite">
+                        </div>
+
+                        <div id="inquiriesContainer" class="account-inquiries-list">
+
+                            <div class="account-loading">
+                                جارٍ تحميل استفساراتك...
+                            </div>
+
+                        </div>
+
+                        <div class="account-actions">
+
+                            <button type="button" class="account-secondary-button" id="refreshInquiriesButton">
+
+                                تحديث الاستفسارات
+
+                            </button>
+
+                            <a href="contact.html" class="account-primary-button"
+                                style="display:inline-flex;align-items:center;text-decoration:none;">
+
+                                إرسال استفسار جديد
+
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- =====================================
+                     روابط الخدمات
+                ====================================== -->
+
+                    <section class="account-section">
+
+                        <div class="account-section-header">
+
+                            <div>
+
+                                <h2>
+                                    اختصارات سريعة
+                                </h2>
+
+                                <p>
+                                    انتقل مباشرة إلى خدمات المتجر.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="account-shortcuts">
+
+
+                            <a href="wishlist.html" class="account-shortcut">
+
+                                <div class="account-shortcut-icon">
+                                    ♡
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        المنتجات المحفوظة
+                                    </strong>
+
+                                    <span>
+                                        استعرض المنتجات التي احتفظت بها
+                                    </span>
+
+                                </div>
+
+                            </a>
+
+
+                            <a href="products.html" class="account-shortcut">
+
+                                <div class="account-shortcut-icon">
+                                    ◈
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        اكتشف المنتجات
+                                    </strong>
+
+                                    <span>
+                                        استكشف تشكيلتنا من الأثاث الخشبي
+                                    </span>
+
+                                </div>
+
+                            </a>
+
+
+                            <a href="cart.html" class="account-shortcut">
+
+                                <div class="account-shortcut-icon">
+                                    🛒
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        سلة المشتريات
+                                    </strong>
+
+                                    <span>
+                                        راجع المنتجات الموجودة في سلتك
+                                    </span>
+
+                                </div>
+
+                            </a>
+
+
+                            <a href="contact.html" class="account-shortcut">
+
+                                <div class="account-shortcut-icon">
+                                    ✉
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        تواصل معنا
+                                    </strong>
+
+                                    <span>
+                                        نحن هنا لمساعدتك
+                                    </span>
+
+                                </div>
+
+                            </a>
+
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================================
+             التذييل
+        ====================================== -->
+
+            <footer class="account-footer">
+
+                IBR20 | للأثاث الخشبي
+
+                <br>
+
+                جودة الخشب وأناقة التصميم.
+
+            </footer>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================
+     ملفات المتجر
+====================================== -->
+
+    <!-- 1. مكتبة Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- 2. ملف المتجر -->
+    <script src="assets/js/store.js"></script>
+
+    <!-- 3. نظام تسجيل الدخول -->
+    <script src="assets/js/auth.js"></script>
+
+    <script>
+
+        (function () {
+
+            "use strict";
+
+
+            /* =========================================
+               عناصر الصفحة
+            ========================================= */
+
+            const $ = id => document.getElementById(id);
+
+
+            const globalAlert = $("accountGlobalAlert");
+
+            const profileAlert = $("profileAlert");
+
+            const ordersAlert = $("ordersAlert");
+
+            const inquiriesAlert = $("inquiriesAlert");
+
+            let currentUser = null;
+
+            let ordersLoaded = false;
+
+            let inquiriesLoaded = false;
+
+            /* =========================================
+               الرسائل
+            ========================================= */
+
+            function showAlert(element, message, type = "info") {
+
+                element.textContent = message;
+
+                element.className =
+                    "account-alert show " + type;
+
+            }
+
+
+            function clearAlert(element) {
+
+                element.textContent = "";
+
+                element.className = "account-alert";
+
+            }
+
+
+            /* =========================================
+               أدوات عرض آمنة
+            ========================================= */
+
+            function escapeHTML(value) {
+
+                return String(value ?? "").replace(
+                    /[&<>"']/g,
+                    character => ({
+
+                        "&": "&amp;",
+                        "<": "&lt;",
+                        ">": "&gt;",
+                        '"': "&quot;",
+                        "'": "&#039;"
+
+                    })[character]
+                );
+
+            }
+
+
+            function formatMoney(value) {
+
+                const number = Number(value) || 0;
+
+                return number.toLocaleString(
+                    "ar-SA",
+                    {
+                        minimumFractionDigits: 2,
+                        maximumFractionDigits: 2
+                    }
+                ) + " ر.س";
+
+            }
+
+
+            function formatDate(value) {
+
+                if (!value) {
+                    return "غير محدد";
+                }
+
+                const date = new Date(value);
+
+                if (Number.isNaN(date.getTime())) {
+                    return "غير محدد";
+                }
+
+                return date.toLocaleDateString(
+                    "ar-SA",
+                    {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric"
+                    }
+                );
+
+            }
+
+
+            function getInitial(name) {
+
+                const value = String(name || "I").trim();
+
+                return value.charAt(0).toUpperCase() || "I";
+
+            }
+
+
+            /* =========================================
+               أسماء حالات الطلبات
+            ========================================= */
+
+            function getOrderStatus(status) {
+
+                const normalized = String(
+                    status || ""
+                ).toLowerCase().trim();
+
+                const statuses = {
+
+                    new: {
+                        label: "طلب جديد",
+                        className: ""
+                    },
+
+                    pending: {
+                        label: "قيد الانتظار",
+                        className: ""
+                    },
+
+                    confirmed: {
+                        label: "تم تأكيد الطلب",
+                        className: "success"
+                    },
+
+                    processing: {
+                        label: "قيد التجهيز",
+                        className: ""
+                    },
+
+                    preparing: {
+                        label: "قيد التجهيز",
+                        className: ""
+                    },
+
+                    shipped: {
+                        label: "تم الشحن",
+                        className: "success"
+                    },
+
+                    out_for_delivery: {
+                        label: "خرج للتوصيل",
+                        className: "success"
+                    },
+
+                    delivered: {
+                        label: "تم التسليم",
+                        className: "success"
+                    },
+
+                    completed: {
+                        label: "مكتمل",
+                        className: "success"
+                    },
+
+                    cancelled: {
+                        label: "ملغي",
+                        className: "danger"
+                    },
+
+                    rejected: {
+                        label: "مرفوض",
+                        className: "danger"
+                    },
+
+                    refunded: {
+                        label: "تم الاسترجاع",
+                        className: "danger"
+                    }
+
+                };
+
+                return statuses[normalized] || {
+
+                    label: status || "قيد المعالجة",
+                    className: ""
+
+                };
+
+            }
+
+
+            /* =========================================
+               عرض بيانات المستخدم
+            ========================================= */
+
+            function renderProfile(user) {
+
+                if (!user) {
+                    return;
+                }
+
+                const metadata =
+                    user.user_metadata || {};
+
+                const name =
+                    metadata.full_name ||
+                    metadata.name ||
+                    "عميل IBR";
+
+                $("welcomeName").textContent = name;
+
+                $("sidebarUserName").textContent = name;
+
+                $("sidebarUserEmail").textContent =
+                    user.email || "";
+
+                $("accountAvatar").textContent =
+                    getInitial(name);
+
+                $("profileName").value =
+                    metadata.full_name ||
+                    metadata.name ||
+                    "";
+
+                $("profileEmail").value =
+                    user.email || "";
+
+                $("profileUserId").value =
+                    user.id || "";
+
+                $("profileCreated").value =
+                    formatDate(user.created_at);
+
+            }
+
+
+            /* =========================================
+               حفظ بيانات العميل
+            ========================================= */
+
+            $("profileForm").addEventListener(
+                "submit",
+                async function (event) {
+
+                    event.preventDefault();
+
+                    clearAlert(profileAlert);
+
+                    const button =
+                        $("saveProfileButton");
+
+                    const name =
+                        $("profileName").value.trim();
+
+                    if (name.length < 2) {
+
+                        showAlert(
+                            profileAlert,
+                            "يرجى إدخال اسم صحيح.",
+                            "error"
+                        );
+
+                        return;
+
+                    }
+
+                    try {
+
+                        button.disabled = true;
+
+                        button.textContent =
+                            "جارٍ الحفظ...";
+
+                        const user =
+                            await window.IBRAuth.updateProfile({
+                                fullName: name
+                            });
+
+                        currentUser = user;
+
+                        renderProfile(user);
+
+                        showAlert(
+                            profileAlert,
+                            "تم تحديث بيانات حسابك بنجاح.",
+                            "success"
+                        );
+
+                    } catch (error) {
+
+                        showAlert(
+                            profileAlert,
+                            window.IBRAuth.getSafeError(error),
+                            "error"
+                        );
+
+                    } finally {
+
+                        button.disabled = false;
+
+                        button.textContent =
+                            "حفظ التعديلات";
+
+                    }
+
+                }
+            );
+
+
+            /* =========================================
+               التنقل بين أقسام الحساب
+            ========================================= */
+
+            function showSection(sectionName) {
+
+                const profile = $("profileSection");
+                const orders = $("ordersSection");
+                const inquiries = $("inquiriesSection");
+
+                profile.hidden = sectionName !== "profile";
+                orders.hidden = sectionName !== "orders";
+                inquiries.hidden = sectionName !== "inquiries";
+
+                document.querySelectorAll(
+                    "[data-account-section]"
+                ).forEach(button => {
+
+                    button.classList.toggle(
+                        "active",
+                        button.dataset.accountSection === sectionName
+                    );
+
+                });
+
+                if (sectionName === "orders" && !ordersLoaded) {
+                    loadOrders();
+                }
+
+                if (sectionName === "inquiries" && !inquiriesLoaded) {
+                    loadInquiries();
+                }
+
+            }
+
+
+
+            document.querySelectorAll(
+                "[data-account-section]"
+            ).forEach(button => {
+
+                button.addEventListener("click", function () {
+
+                    showSection(
+                        this.dataset.accountSection
+                    );
+
+                });
+
+            });
+
+
+            /* =========================================
+               عرض منتج داخل الطلب
+            ========================================= */
+
+            function renderOrderProduct(item) {
+
+                const name = escapeHTML(
+                    item.product_name || "منتج من IBR"
+                );
+
+                const image =
+                    item.product_image_url || "";
+
+                const safeImage = escapeHTML(image);
+
+                const quantity =
+                    Number(item.quantity) || 0;
+
+                const price =
+                    Number(item.unit_price) || 0;
+
+                const imageHTML = image
+                    ? `
+                <img
+                    src="${safeImage}"
+                    alt="${name}"
+                    loading="lazy"
+                    onerror="this.style.display='none'">
+              `
+                    : `
+                <div class="account-order-product img-placeholder">
+                    <span>IBR</span>
+                </div>
+              `;
+
+                return `
+
+            <div class="account-order-product">
+
+                ${imageHTML}
+
+                <div class="account-order-product-info">
+
+                    <strong>${name}</strong>
+
+                    <span>
+                        الكمية: ${quantity}
+                        ${price > 0 ? " · " + formatMoney(price) : ""}
+                    </span>
+
+                </div>
+
+            </div>
+
+        `;
+
+            }
+
+
+            /* =========================================
+               بطاقة الطلب
+            ========================================= */
+
+            function renderOrder(order) {
+
+                const orderNumber = escapeHTML(
+                    order.order_number || order.id || "—"
+                );
+
+                const status =
+                    getOrderStatus(order.status);
+
+                const statusLabel =
+                    escapeHTML(status.label);
+
+                const orderDate =
+                    formatDate(order.created_at);
+
+                const items = Array.isArray(order.items)
+                    ? order.items
+                    : [];
+
+                const productsHTML = items.length
+                    ? items.map(renderOrderProduct).join("")
+                    : `
+                <div class="account-empty">
+                    <p>لا توجد تفاصيل منتجات لهذا الطلب.</p>
+                </div>
+              `;
+
+                const total =
+                    formatMoney(order.total_amount);
+
+                return `
+
+            <article class="account-order-card">
+
+                <div class="account-order-header">
+
+                    <div>
+
+                        <div class="account-order-number">
+                            طلب رقم: ${orderNumber}
+                        </div>
+
+                        <span class="account-order-date">
+                            تاريخ الطلب: ${orderDate}
+                        </span>
+
+                    </div>
+
+
+                    <span class="account-order-status ${status.className}">
+                        ${statusLabel}
+                    </span>
+
+                </div>
+
+
+                <div class="account-order-products">
+
+                    ${productsHTML}
+
+                </div>
+
+
+                <div class="account-order-total">
+
+                    <span>
+                        إجمالي الطلب
+                    </span>
+
+                    <strong>
+                        ${total}
+                    </strong>
+
+                </div>
+
+            </article>
+
+        `;
+
+            }
+
+
+            /* =========================================
+               حالات استفسارات العميل
+            ========================================= */
+
+            function getInquiryStatus(status) {
+
+                const normalized = String(
+                    status || ""
+                ).toLowerCase().trim();
+
+                const statuses = {
+
+                    new: {
+                        label: "استفسار جديد",
+                        className: ""
+                    },
+
+                    pending: {
+                        label: "بانتظار الرد",
+                        className: ""
+                    },
+
+                    in_progress: {
+                        label: "قيد المراجعة",
+                        className: ""
+                    },
+
+                    processing: {
+                        label: "قيد المعالجة",
+                        className: ""
+                    },
+
+                    answered: {
+                        label: "تم الرد",
+                        className: "success"
+                    },
+
+                    replied: {
+                        label: "تم الرد",
+                        className: "success"
+                    },
+
+                    resolved: {
+                        label: "تمت المعالجة",
+                        className: "success"
+                    },
+
+                    closed: {
+                        label: "مغلق",
+                        className: "success"
+                    },
+
+                    rejected: {
+                        label: "غير مقبول",
+                        className: "danger"
+                    }
+
+                };
+
+                return statuses[normalized] || {
+                    label: status || "قيد المتابعة",
+                    className: ""
+                };
+
+            }
+
+
+            /* =========================================
+               أنواع الاستفسارات
+            ========================================= */
+
+            function getInquiryType(type) {
+
+                const types = {
+
+                    inquiry: "استفسار عام",
+                    general: "استفسار عام",
+                    product: "استفسار عن منتج",
+                    product_inquiry: "استفسار عن منتج",
+                    complaint: "شكوى",
+                    suggestion: "اقتراح",
+                    support: "طلب مساعدة"
+
+                };
+
+                const normalized = String(type || "").toLowerCase();
+
+                return types[normalized] || type || "استفسار";
+
+
+            }
+
+
+            /* =========================================
+               التحقق من رابط صورة المنتج
+            ========================================= */
+
+            function getSafeInquiryImage(url) {
+
+                if (!url) {
+                    return "";
+                }
+
+                try {
+
+                    const parsed = new URL(
+                        String(url),
+                        window.location.origin
+                    );
+
+                    if (
+                        parsed.protocol !== "https:" &&
+                        parsed.protocol !== "http:"
+                    ) {
+                        return "";
+                    }
+
+                    return parsed.href;
+
+                } catch {
+
+                    return "";
+
+                }
+
+            }
+
+
+            /* =========================================
+               بطاقة الاستفسار
+            ========================================= */
+
+            function renderInquiry(inquiry) {
+
+                const inquiryNumber = escapeHTML(
+                    inquiry.inquiry_number || inquiry.id || "—"
+                );
+
+                const date = formatDate(
+                    inquiry.created_at
+                );
+
+                const status = getInquiryStatus(
+                    inquiry.status
+                );
+
+                const statusLabel = escapeHTML(
+                    status.label
+                );
+
+                const type = escapeHTML(
+                    getInquiryType(inquiry.message_type)
+                );
+
+                const subject = escapeHTML(
+                    inquiry.subject || "استفسار بدون عنوان"
+                );
+
+                const message = escapeHTML(
+                    inquiry.message || "لا توجد تفاصيل متاحة."
+                );
+
+                const productName = escapeHTML(
+                    inquiry.product_name || ""
+                );
+
+                const productSku = escapeHTML(
+                    inquiry.product_sku || ""
+                );
+
+                const image = getSafeInquiryImage(
+                    inquiry.product_image_url
+                );
+
+                const reply = String(
+                    inquiry.customer_reply || ""
+                ).trim();
+
+                const productHTML = productName
+                    ? `
+            <div class="account-inquiry-product">
+
+                ${image
+                        ? `
+                        <img
+                            src="${escapeHTML(image)}"
+                            alt="${productName}"
+                            loading="lazy">
+                    `
+                        : ""
+                    }
+
+                <div>
+
+                    <strong>${productName}</strong>
+
+                    ${productSku
+                        ? `
+                            <span>
+                                رقم المنتج: ${productSku}
+                            </span>
+                        `
+                        : ""
+                    }
+
+                </div>
+
+            </div>
+        `
+                    : "";
+
+
+                const replyHTML = reply
+                    ? `
+            <div class="account-inquiry-reply">
+
+                <strong>
+                    رد فريق IBR
+                </strong>
+
+                <p>${escapeHTML(reply)}</p>
+
+                ${inquiry.customer_reply_at
+                        ? `
+                        <span class="account-inquiry-date">
+                            تاريخ الرد:
+                            ${formatDate(inquiry.customer_reply_at)}
+                        </span>
+                    `
+                        : ""
+                    }
+
+            </div>
+        `
+                    : `
+            <div class="account-inquiry-message">
+
+                <strong>
+                    حالة الرد
+                </strong>
+
+                <p>
+                    ${inquiry.status === "answered"
+                        ? "تم تسجيل الرد، لكن لا توجد رسالة رد متاحة للعرض."
+                        : "لم يصلك رد بعد. سيظهر رد فريق IBR هنا عند إضافته."
+                    }
+                </p>
+
+            </div>
+        `;
+
+
+                return `
+
+        <article class="account-inquiry-card">
+
+            <div class="account-inquiry-header">
+
+                <div>
+
+                    <div class="account-inquiry-number">
+                        رقم الاستفسار: ${inquiryNumber}
+                    </div>
+
+                    <span class="account-inquiry-date">
+                        تاريخ الإرسال: ${date}
+                    </span>
+
+                </div>
+
+                <span class="account-inquiry-status ${status.className}">
+                    ${statusLabel}
+                </span>
+
+            </div>
+
+            <div class="account-inquiry-subject">
+                ${subject}
+            </div>
+
+            <span class="account-inquiry-date">
+                نوع الاستفسار: ${type}
+            </span>
+
+            ${productHTML}
+
+            <div class="account-inquiry-message">
+
+                <strong>
+                    تفاصيل استفسارك
+                </strong>
+
+                <p>${message}</p>
+
+            </div>
+
+            ${replyHTML}
+
+        </article>
+
+    `;
+
+            }
+
+
+            /* =========================================
+               تحميل استفسارات العميل
+            ========================================= */
+
+            async function loadInquiries() {
+
+                const container = $("inquiriesContainer");
+
+                container.innerHTML = `
+        <div class="account-loading">
+            جارٍ تحميل استفساراتك...
+        </div>
+    `;
+
+                clearAlert(inquiriesAlert);
+
+                try {
+
+                    if (
+                        !window.IBRAuth ||
+                        typeof window.IBRAuth.getMyInquiries !== "function"
+                    ) {
+
+                        throw new Error(
+                            "خدمة استفسارات الحساب غير متاحة."
+                        );
+
+                    }
+
+                    const result = await window.IBRAuth.getMyInquiries({
+                        limit: 50,
+                        offset: 0
+                    });
+
+                    const inquiries = Array.isArray(result?.inquiries)
+                        ? result.inquiries
+                        : [];
+
+                    const total = Number(result?.total) || 0;
+
+                    inquiriesLoaded = true;
+
+                    $("inquiriesCount").textContent =
+                        total.toLocaleString("ar-SA") + " استفسار";
+
+
+                    if (!inquiries.length) {
+
+                        container.innerHTML = `
+
+                <div class="account-empty">
+
+                    <div class="account-empty-icon">
+                        ✉
+                    </div>
+
+                    <h3>
+                        لا توجد استفسارات مرتبطة بحسابك
+                    </h3>
+
+                    <p>
+                        عند إرسال استفسار أثناء تسجيل الدخول،
+                        ستظهر تفاصيله ورد الإدارة هنا.
+                    </p>
+
+                    <a
+                        href="contact.html"
+                        class="account-primary-button"
+                        style="display:inline-flex;align-items:center;text-decoration:none;">
+
+                        إرسال استفسار جديد
+
+                    </a>
+
+                </div>
+
+            `;
+
+                        return;
+
+                    }
+
+
+                    container.innerHTML = inquiries
+                        .map(renderInquiry)
+                        .join("");
+
+
+                } catch (error) {
+
+                    inquiriesLoaded = false;
+
+                    container.innerHTML = `
+
+            <div class="account-empty">
+
+                <div class="account-empty-icon">
+                    !
+                </div>
+
+                <h3>
+                    تعذر تحميل الاستفسارات
+                </h3>
+
+                <p>
+                    لم نتمكن من جلب استفساراتك حالياً.
+                    يرجى المحاولة مرة أخرى.
+                </p>
+
+                <button
+                    type="button"
+                    class="account-secondary-button"
+                    onclick="window.IBRAccountPage.loadInquiries()">
+
+                    إعادة المحاولة
+
+                </button>
+
+            </div>
+
+        `;
+
+                    showAlert(
+                        inquiriesAlert,
+                        window.IBRAuth.getSafeError(error),
+                        "error"
+                    );
+
+                }
+
+            }
+
+            /* =========================================
+               تحميل الطلبات
+            ========================================= */
+
+            async function loadOrders() {
+
+                const container =
+                    $("ordersContainer");
+
+                container.innerHTML = `
+            <div class="account-loading">
+                جارٍ تحميل طلباتك...
+            </div>
+        `;
+
+                clearAlert(ordersAlert);
+
+                try {
+
+                    const orders =
+                        await window.IBRAuth.getMyOrders({
+                            limit: 50,
+                            offset: 0
+                        });
+
+                    ordersLoaded = true;
+
+                    if (!Array.isArray(orders) || !orders.length) {
+
+                        $("ordersCount").textContent =
+                            "0 طلب";
+
+                        container.innerHTML = `
+
+                    <div class="account-empty">
+
+                        <div class="account-empty-icon">
+                            ▤
+                        </div>
+
+                        <h3>
+                            لا توجد طلبات مرتبطة بحسابك حتى الآن
+                        </h3>
+
+                        <p>
+                            عندما تنفذ طلباً أثناء تسجيل الدخول،
+                            ستظهر تفاصيله هنا.
+                        </p>
+
+                        <a
+                            href="products.html"
+                            class="account-primary-button"
+                            style="display:inline-flex;align-items:center;text-decoration:none;">
+
+                            اكتشف المنتجات
+
+                        </a>
+
+                    </div>
+
+                `;
+
+                        return;
+
+                    }
+
+                    $("ordersCount").textContent =
+                        orders.length.toLocaleString("ar-SA") +
+                        " طلب";
+
+                    container.innerHTML =
+                        orders.map(renderOrder).join("");
+
+                } catch (error) {
+
+                    ordersLoaded = false;
+
+                    container.innerHTML = `
+
+                <div class="account-empty">
+
+                    <div class="account-empty-icon">
+                        !
+                    </div>
+
+                    <h3>
+                        تعذر تحميل الطلبات
+                    </h3>
+
+                    <p>
+                        لم نتمكن من جلب طلباتك حالياً.
+                        يمكنك المحاولة مرة أخرى.
+                    </p>
+
+                    <button
+                        type="button"
+                        class="account-secondary-button"
+                        onclick="window.IBRAccountPage.loadOrders()">
+
+                        إعادة المحاولة
+
+                    </button>
+
+                </div>
+
+            `;
+
+                    showAlert(
+                        ordersAlert,
+                        window.IBRAuth.getSafeError(error),
+                        "error"
+                    );
+
+                }
+
+            }
+
+
+            /* =========================================
+               تحديث البيانات
+            ========================================= */
+
+            $("refreshAccountButton").addEventListener(
+                "click",
+                async function () {
+
+                    clearAlert(globalAlert);
+
+                    try {
+
+                        const state =
+                            await window.IBRAuth.init();
+
+                        if (state?.user) {
+
+                            currentUser = state.user;
+
+                            renderProfile(currentUser);
+
+                            showAlert(
+                                globalAlert,
+                                "تم تحديث بيانات الحساب.",
+                                "success"
+                            );
+
+                        }
+
+                    } catch (error) {
+
+                        showAlert(
+                            globalAlert,
+                            window.IBRAuth.getSafeError(error),
+                            "error"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            $("refreshOrdersButton").addEventListener(
+                "click",
+                function () {
+
+                    loadOrders();
+
+                }
+            );
+
+
+            $("refreshInquiriesButton").addEventListener(
+                "click",
+                function () {
+
+                    loadInquiries();
+
+                }
+            );
+
+
+            /* =========================================
+               تسجيل الخروج
+            ========================================= */
+
+            $("logoutButton").addEventListener(
+                "click",
+                async function () {
+
+                    const button = this;
+
+                    const confirmed = window.confirm(
+                        "هل تريد تسجيل الخروج من حسابك؟"
+                    );
+
+                    if (!confirmed) {
+                        return;
+                    }
+
+                    try {
+
+                        button.disabled = true;
+
+                        button.textContent =
+                            "جارٍ تسجيل الخروج...";
+
+                        await window.IBRAuth.signOut();
+
+                    } catch (error) {
+
+                        button.disabled = false;
+
+                        button.innerHTML =
+                            "<span>↪</span> تسجيل الخروج";
+
+                        showAlert(
+                            globalAlert,
+                            window.IBRAuth.getSafeError(error),
+                            "error"
+                        );
+
+                    }
+
+                }
+            );
+
+
+            /* =========================================
+               تهيئة الحساب
+            ========================================= */
+
+            async function initializeAccount() {
+
+                if (!window.IBRAuth) {
+
+                    showAlert(
+                        globalAlert,
+                        "نظام الحسابات غير متاح. تحقق من تحميل ملفات JavaScript.",
+                        "error"
+                    );
+
+                    return;
+
+                }
+
+                try {
+
+                    const state =
+                        await window.IBRAuth.init();
+
+                    if (!state?.isAuthenticated) {
+
+                        await window.IBRAuth.requireAuth();
+
+                        return;
+
+                    }
+
+                    currentUser = state.user;
+
+                    renderProfile(currentUser);
+
+                } catch (error) {
+
+                    showAlert(
+                        globalAlert,
+                        window.IBRAuth.getSafeError(error),
+                        "error"
+                    );
+
+                }
+
+            }
+
+
+            /* =========================================
+               واجهة الصفحة
+            ========================================= */
+            window.IBRAccountPage = {
+
+                loadOrders,
+
+                loadInquiries,
+
+                showSection,
+
+                renderProfile
+
+            };
+
+
+            initializeAccount();
+
+
+        })();
+
+    </script>
+
+
+</body>
+
+</html>

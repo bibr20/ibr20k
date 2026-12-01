@@ -1,0 +1,367 @@
+```html
+<!doctype html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="#68452e">
+        <meta name="description"
+            content="إتمام طلبك من متجر IBR20 للأثاث الخشبي.">
+        <title>إتمام الطلب | IBR20</title>
+
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/order.css">
+
+        <script src="assets/js/ibr-sentry.js"></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">IBR20</span>
+                <span>للأثاث الخشبي</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="فتح القائمة"
+                aria-expanded="false">☰</button>
+
+            <nav class="nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="ibr-ai.html">مساعد IBR</a>
+                <a href="products.html">المنتجات</a>
+                <a href="IBR20_about.html">من نحن</a>
+                <a href="track-order.html">تتبّع طلبك</a>
+                <a href="track-inquiry.html">متابعة الاستفسار</a>
+                <a href="wishlist.html">القائمة المفضلة</a>
+                <a href="cart.html">السلة <span class="cart-count">0</span></a>
+            </nav>
+        </header>
+
+        <main class="order-page">
+            <section class="page-hero">
+                <div class="wrap">
+                    <h1>إتمام الطلب</h1>
+                    <p>خطوة أخيرة لإرسال طلبك إلى فريق IBR20 ومراجعة تفاصيله.</p>
+                </div>
+            </section>
+
+            <section class="section wrap">
+                <div class="order-layout">
+                    <div class="order-main">
+                        <!-- مراجعة المنتجات -->
+                        <section class="order-panel">
+                            <div class="order-panel-heading">
+                                <div>
+                                    <h2>مراجعة المنتجات</h2>
+                                    <p>تأكد من المنتجات والكميات قبل إرسال الطلب.</p>
+                                </div>
+
+                                <a class="order-edit-link"
+                                    href="cart.html">تعديل السلة</a>
+                            </div>
+
+                            <div id="order-loading" class="order-message">
+                        جارٍ تحميل منتجات السلة...
+                    </div>
+
+                            <div id="order-error"
+                                class="order-message order-error" hidden></div>
+
+                            <div id="order-empty" class="order-empty" hidden>
+                                <h3>سلتك فارغة</h3>
+                                <p>أضف المنتجات التي ترغب بشرائها أولاً.</p>
+                                <a href="products.html"
+                                    class="btn btn-primary">تصفح المنتجات</a>
+                            </div>
+
+                            <div id="order-items" class="order-items"></div>
+
+                            <div id="order-totals" class="order-totals" hidden>
+                                <div class="order-total-row">
+                                    <span>الإجمالي قبل الخصم</span>
+                                    <strong id="order-subtotal">—</strong>
+                                </div>
+
+                                <div class="order-total-row order-discount-row"
+                                    id="order-discount-row" hidden>
+                                    <span>إجمالي الخصم</span>
+                                    <strong id="order-discount">—</strong>
+                                </div>
+
+                                <div class="order-total-row order-grand-total">
+                                    <span>الإجمالي بعد الخصم</span>
+                                    <strong id="order-final-total">—</strong>
+                                </div>
+
+                                <p class="order-shipping-note">
+                            تكلفة التوصيل وموعده يتم تأكيدهما معك بعد مراجعة الطلب.
+                        </p>
+                            </div>
+                        </section>
+
+                        <!-- بيانات العميل -->
+                        <section class="order-panel">
+                            <h2>بيانات العميل والتوصيل</h2>
+
+                            <p class="order-panel-description">
+                        أدخل بياناتك بدقة ليتمكن فريقنا من التواصل معك ومراجعة طلبك وتأكيد تفاصيل التوصيل.
+                    </p>
+
+                            <form id="checkout-form" class="order-form">
+                                <div class="order-fields">
+                                    <div class="field">
+                                        <label
+                                            for="order-name">الاسم الكامل</label>
+                                        <input
+                                            id="order-name"
+                                            name="name"
+                                            type="text"
+                                            maxlength="120"
+                                            autocomplete="name"
+                                            required
+                                            placeholder="أدخل اسمك الكامل">
+                                    </div>
+
+                                    <div class="field">
+                                        <label
+                                            for="order-phone">رقم الجوال</label>
+                                        <input
+                                            id="order-phone"
+                                            name="phone"
+                                            type="tel"
+                                            maxlength="30"
+                                            autocomplete="tel"
+                                            required
+                                            placeholder="05xxxxxxxx">
+                                    </div>
+
+                                    <div class="field">
+                                        <label for="order-city">المدينة</label>
+                                        <input
+                                            id="order-city"
+                                            name="city"
+                                            type="text"
+                                            maxlength="120"
+                                            autocomplete="address-level2"
+                                            required
+                                            placeholder="أدخل المدينة">
+                                    </div>
+
+                                    <div class="field">
+                                        <label
+                                            for="order-neighborhood">الحي</label>
+                                        <input
+                                            id="order-neighborhood"
+                                            name="neighborhood"
+                                            type="text"
+                                            maxlength="120"
+                                            autocomplete="address-level3"
+                                            required
+                                            placeholder="أدخل اسم الحي">
+                                    </div>
+
+                                    <div class="field full">
+                                        <label
+                                            for="order-address">العنوان بالتفصيل</label>
+                                        <textarea
+                                            id="order-address"
+                                            name="address"
+                                            maxlength="1000"
+                                            autocomplete="street-address"
+                                            required
+                                            placeholder="الشارع، رقم المبنى، وأقرب معلم..."></textarea>
+                                    </div>
+
+                                    <div class="field full">
+                                        <label
+                                            for="order-notes">ملاحظات إضافية (اختياري)</label>
+                                        <textarea
+                                            id="order-notes"
+                                            name="notes"
+                                            maxlength="2000"
+                                            placeholder="أضف أي معلومات أخرى تساعدنا في مراجعة طلبك أو تنسيق التوصيل..."></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- طريقة الدفع -->
+                                <div class="order-payment">
+                                    <div class="order-payment-icon"
+                                        aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="1.8"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <rect x="2.5" y="5" width="19"
+                                                height="14" rx="2.5"></rect>
+                                            <path d="M2.5 10h19"></path>
+                                            <path d="M6.5 15h4"></path>
+                                        </svg>
+                                    </div>
+
+                                    <div class="order-payment-content">
+                                        <span
+                                            class="order-payment-label">طريقة الدفع</span>
+                                        <strong>الدفع نقداً عند الاستلام</strong>
+                                        <p>
+                                    أرسل طلبك الآن دون دفع إلكتروني.
+                                    سيتواصل معك فريقنا لمراجعة الطلب وتأكيد تفاصيله،
+                                    ويتم سداد المبلغ عند استلام الطلب.
+                                </p>
+                                    </div>
+                                </div>
+
+                                <!-- توضيح قبل الإرسال -->
+                                <div class="order-consent">
+                                    <p>
+                                بإرسال الطلب، فإنك تؤكد صحة بيانات التواصل والعنوان المدخلين.
+                                سيقوم فريق IBR20 بمراجعة طلبك والتواصل معك لتأكيد التفاصيل
+                                قبل البدء في التجهيز والتنسيق للتوصيل.
+                            </p>
+                                </div>
+
+                                <button
+                                    type="submit"
+                                    id="order-submit"
+                                    class="btn btn-primary order-submit">
+                            تأكيد وإرسال الطلب
+                        </button>
+
+                                <p class="order-secure-note">
+                            لن يتم خصم أي مبلغ إلكترونياً عند إرسال الطلب.
+                        </p>
+                            </form>
+                        </section>
+                    </div>
+
+                    <!-- المعلومات الجانبية -->
+                    <aside class="order-side">
+                        <div class="order-side-card">
+                            <h3>ماذا يحدث بعد إرسال الطلب؟</h3>
+
+                            <ol class="order-steps">
+                                <li>
+                                    <strong>استلام الطلب</strong>
+                                    <span>يتم تسجيل طلبك وإصدار رقم خاص لمتابعته.</span>
+                                </li>
+
+                                <li>
+                                    <strong>المراجعة والتأكيد</strong>
+                                    <span>يتواصل معك فريقنا لمراجعة المنتجات والبيانات والتفاصيل.</span>
+                                </li>
+
+                                <li>
+                                    <strong>التجهيز والتوصيل</strong>
+                                    <span>يتم تنسيق التجهيز والتوصيل وإبلاغك بالتفاصيل المتفق عليها.</span>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <div class="order-side-card">
+                            <h3>تحتاج إلى مساعدة؟</h3>
+
+                            <p>
+                        إذا كانت لديك أسئلة حول المنتجات أو الطلب، يسعد فريقنا بمساعدتك.
+                    </p>
+
+                            <a
+                                href="https://wa.me/966595811980"
+                                target="_blank"
+                                rel="noopener"
+                                class="order-whatsapp">
+                        التواصل عبر واتساب
+                    </a>
+                        </div>
+
+                        <div class="order-side-links">
+                            <a
+                                href="contact.html">لديك طلب تفصيل أو تخصيص؟ أرسل استفسارك</a>
+                            <a href="cart.html">العودة إلى السلة</a>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- مزايا وخدمات الطلب -->
+            <section class="order-trust-section wrap"
+                aria-label="معلومات مهمة عن الطلب">
+                <div class="order-trust">
+                    <div class="order-trust-item">
+                        <span class="order-trust-icon"
+                            aria-hidden="true">🚚</span>
+                        <div>
+                            <strong>تحديد التوصيل بعد التواصل</strong>
+                            <p>نتواصل معك لتأكيد تفاصيل التوصيل والموعد والتكلفة.</p>
+                        </div>
+                    </div>
+
+                    <div class="order-trust-item">
+                        <span class="order-trust-icon"
+                            aria-hidden="true">💳</span>
+                        <div>
+                            <strong>الدفع عند الاستلام</strong>
+                            <p>لا يلزمك الدفع إلكترونياً عند إرسال الطلب.</p>
+                        </div>
+                    </div>
+
+                    <div class="order-trust-item">
+                        <span class="order-trust-icon"
+                            aria-hidden="true">🤝</span>
+                        <div>
+                            <strong>تأكيد الطلب مع فريق المتجر</strong>
+                            <p>يراجع فريقنا طلبك ويتواصل معك لتأكيد التفاصيل.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-inner">
+                <div>
+                    <h3>IBR20 · للأثاث الخشبي</h3>
+                    <p>
+                أثاث نصنعه ليفهم احتياجاتك. ورشة للأثاث الخشبي،
+                مع اهتمام بالتفاصيل والتصميم العملي.
+            </p>
+                </div>
+
+                <div>
+                    <h3>روابط المتجر</h3>
+
+                    <div class="footer-links">
+                        <a href="ibr-ai.html">مساعد IBR</a>
+                        <a href="products.html">المنتجات</a>
+                        <a href="IBR20_about.html">من نحن</a>
+                        <a href="contact.html">التواصل والاستفسارات</a>
+                        <a href="track-order.html">تتبّع طلبك</a>
+                        <a href="track-inquiry.html">متابعة الاستفسار</a>
+                        <a href="wishlist.html">القائمة المفضلة</a>
+                        <a href="cart.html">سلة المشتريات</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>تواصل معنا</h3>
+                    <a href="https://wa.me/966595811980" target="_blank"
+                        rel="noopener">
+                واتساب
+            </a>
+                </div>
+            </div>
+
+            <div class="copyright">
+        © IBR20 — جميع الحقوق محفوظة
+    </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script src="assets/js/store.js"></script>
+        <script src="assets/js/auth.js"></script>
+        <script src="assets/js/ibr-analytics.js"></script>
+        <script src="assets/js/ibr-analytics-consent.js"></script>
+        <script src="assets/js/ibr-order.js"></script>
+    </body>
+</html>
+```

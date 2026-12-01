@@ -1,0 +1,596 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f4ef">
+    <meta name="color-scheme" content="light">
+
+    <meta name="description"
+        content="مساعد IBR AI لخدمتك في البحث عن الأثاث الخشبي، وتخصيص المنتجات، واستشارات التصميم، ومتابعة الطلبات والتواصل مع فريق IBR.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="مساعد IBR AI | IBR للأثاث الخشبي">
+    <meta property="og:description"
+        content="اكتشف منتجات IBR، واستكشف خيارات تخصيص الأثاث، واحصل على المساعدة في خدمات الورشة.">
+    <meta property="og:locale" content="ar_SA">
+
+    <title>مساعد IBR AI | IBR للأثاث الخشبي</title>
+
+    <!-- تصميم صفحة المساعد -->
+    <link rel="stylesheet" href="assets/css/ibr-ai.css">
+    <link rel="stylesheet" href="assets/css/ibr-ai-handoff.css">
+
+    <!-- أيقونات الصفحة -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- رابط تجاوز القائمة للوصول إلى المحتوى -->
+    <a href="#aiMainContent" class="ai-visually-hidden">
+        الانتقال إلى المحتوى الرئيسي
+    </a>
+
+
+    <!-- ==================================================
+         رأس الصفحة
+    =================================================== -->
+    <header class="ai-header">
+
+        <div class="ai-header-inner">
+
+            <a href="index.html" class="ai-brand" aria-label="العودة إلى الصفحة الرئيسية">
+                <span class="ai-brand-name">IBR</span>
+                <span class="ai-brand-description">للأثاث الخشبي</span>
+            </a>
+
+            <nav class="ai-navigation" aria-label="القائمة الرئيسية">
+
+                <a href="index.html">الرئيسية</a>
+                <a href="products.html">المنتجات</a>
+                <a href="IBR20_about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+
+            </nav>
+
+            <div class="ai-header-actions">
+
+                <a href="cart.html" class="ai-cart-link" aria-label="الانتقال إلى سلة المشتريات">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span>السلة</span>
+                </a>
+
+                <button
+                    type="button"
+                    class="ai-menu-toggle"
+                    id="aiMenuToggle"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false"
+                    aria-controls="aiMobileNavigation">
+
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- قائمة الجوال -->
+        <nav
+            class="ai-mobile-navigation"
+            id="aiMobileNavigation"
+            aria-label="قائمة الجوال">
+
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+            <a href="IBR20_about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="cart.html">سلة المشتريات</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================================================
+         المحتوى الرئيسي
+    =================================================== -->
+    <main class="ai-main" id="aiMainContent">
+
+        <!-- مقدمة المساعد -->
+        <section class="ai-hero" aria-labelledby="aiHeroTitle">
+
+            <div class="ai-hero-content">
+
+                <span class="ai-eyebrow">
+                    <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                    تجربة خدمة أكثر ذكاءً
+                </span>
+
+                <h1 id="aiHeroTitle">
+                    مرحباً بك في
+                    <span>IBR AI</span>
+                </h1>
+
+                <p class="ai-hero-description">
+                    مساعدك للتعرف على منتجاتنا، واستكشاف أفكار الأثاث،
+                    وتخصيص طلبك، والحصول على المساعدة في مختلف خدمات الورشة.
+                </p>
+
+                <div class="ai-hero-features">
+
+                    <span>
+                        <i class="fa-solid fa-couch" aria-hidden="true"></i>
+                        استكشاف المنتجات
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-ruler-combined" aria-hidden="true"></i>
+                        تخصيص الأثاث
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                        خدمة العملاء
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="ai-hero-decoration" aria-hidden="true">
+
+                <div class="ai-decoration-circle">
+                    <i class="fa-solid fa-sparkles"></i>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             مساحة المساعد
+        =================================================== -->
+        <section
+            class="ai-workspace"
+            aria-label="محادثة مساعد IBR AI">
+
+            <!-- عنوان المحادثة -->
+            <div class="ai-workspace-header">
+
+                <div class="ai-assistant-identity">
+
+                    <div class="ai-assistant-avatar" aria-hidden="true">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <div>
+                        <h2>مساعد IBR AI</h2>
+                        <p>مساعدك لخدمات ومنتجات IBR</p>
+                    </div>
+
+                </div>
+
+
+                <!-- حالة الاتصال -->
+                <div
+                    class="ai-connection-status"
+                    id="aiConnectionStatus"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true">
+
+                    <span class="ai-status-dot" aria-hidden="true"></span>
+
+                    <span id="aiConnectionText">
+                        بانتظار تفعيل الاتصال
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 محتوى المحادثة
+            =================================================== -->
+            <div
+                class="ai-chat-area"
+                id="aiChatArea"
+                role="log"
+                aria-label="سجل المحادثة"
+                aria-live="polite"
+                aria-relevant="additions"
+                aria-atomic="false">
+
+                <!-- سياق المنتج القادم من صفحة المنتج -->
+                <div
+                    id="aiProductContext"
+                    class="ai-product-context"
+                    hidden
+                    aria-live="polite">
+                </div>
+
+
+                <!-- رسالة الترحيب -->
+                <div class="ai-welcome-message" id="aiWelcomeMessage">
+
+                    <div class="ai-welcome-icon" aria-hidden="true">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+
+                    <h3>كيف يمكنني مساعدتك اليوم؟</h3>
+
+                    <p>
+                        اكتب ما تبحث عنه أو اختر إحدى الخدمات التالية
+                        للبدء في تحديد احتياجك.
+                    </p>
+
+                </div>
+
+                <!--
+                    تضاف رسائل العميل والمساعد بواسطة JavaScript.
+                    يجب أن تكون الرسائل النصية معروضة بطريقة آمنة
+                    دون تفسير مدخلات المستخدم على أنها HTML.
+                -->
+
+            </div>
+
+
+            <!-- ==================================================
+                 اقتراحات الخدمات
+            =================================================== -->
+            <div class="ai-services-section">
+
+                <div class="ai-section-heading">
+
+                    <h3>كيف يمكنني خدمتك؟</h3>
+
+                    <p>اختر المجال الذي ترغب في المساعدة فيه</p>
+
+                </div>
+
+
+                <div class="ai-service-grid">
+
+                    <!-- البحث عن المنتجات -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد البحث عن منتج مناسب من منتجات IBR.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            البحث عن المنتجات
+                        </span>
+
+                        <span class="ai-service-description">
+                            ساعدني في العثور على الأثاث المناسب
+                        </span>
+
+                    </button>
+
+
+                    <!-- تخصيص وتصميم الأثاث -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد الاستفسار عن إمكانية تخصيص قطعة أثاث.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-ruler-combined"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            تخصيص وتصميم الأثاث
+                        </span>
+
+                        <span class="ai-service-description">
+                            المقاسات والألوان والخشب والتصميم
+                        </span>
+
+                    </button>
+
+
+                    <!-- متابعة الطلبات -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد معرفة طريقة متابعة طلبي.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-box-open"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            متابعة الطلبات
+                        </span>
+
+                        <span class="ai-service-description">
+                            المساعدة في الاستعلام عن طلب سابق
+                        </span>
+
+                    </button>
+
+
+                    <!-- الاستفسارات -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد إرسال استفسار إلى فريق IBR.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-message"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            الاستفسارات
+                        </span>
+
+                        <span class="ai-service-description">
+                            أرسل استفسارك وسنساعدك في توجيهه
+                        </span>
+
+                    </button>
+
+
+                    <!-- الشكاوى والملاحظات -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد تقديم شكوى أو الإبلاغ عن مشكلة في منتج.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            الشكاوى والملاحظات
+                        </span>
+
+                        <span class="ai-service-description">
+                            تسجيل مشكلة أو ملاحظة لمتابعتها
+                        </span>
+
+                    </button>
+
+
+                    <!-- التواصل مع موظف -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد التواصل مع أحد موظفي IBR.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-headset"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            التواصل مع موظف
+                        </span>
+
+                        <span class="ai-service-description">
+                            طلب المساعدة من فريق العمل
+                        </span>
+
+                    </button>
+
+
+                    <!-- التقييم والمتابعة -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد تقديم تقييم أو ملاحظات حول تجربتي.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-star"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            التقييم والمتابعة
+                        </span>
+
+                        <span class="ai-service-description">
+                            شاركنا رأيك في تجربتك مع IBR
+                        </span>
+
+                    </button>
+
+
+                    <!-- استشارات الأثاث -->
+                    <button
+                        type="button"
+                        class="ai-service-card"
+                        data-prompt="أريد استشارة حول اختيار الأثاث المناسب لمساحتي.">
+
+                        <span class="ai-service-icon" aria-hidden="true">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </span>
+
+                        <span class="ai-service-title">
+                            استشارات الأثاث
+                        </span>
+
+                        <span class="ai-service-description">
+                            أفكار ومقترحات تناسب احتياجك
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================================================
+                 منطقة كتابة الرسائل
+            =================================================== -->
+            <div class="ai-composer">
+
+                <form
+                    id="aiMessageForm"
+                    autocomplete="off"
+                    novalidate>
+
+                    <label
+                        for="aiMessageInput"
+                        class="ai-visually-hidden">
+
+                        اكتب رسالتك للمساعد
+
+                    </label>
+
+
+                    <textarea
+                        id="aiMessageInput"
+                        name="message"
+                        rows="1"
+                        maxlength="4000"
+                        placeholder="اكتب رسالتك هنا..."
+                        aria-label="اكتب رسالتك لمساعد IBR AI"
+                        aria-describedby="aiCharacterCount"
+                        required>
+                    </textarea>
+
+
+                    <button
+                        type="submit"
+                        id="aiSendButton"
+                        class="ai-send-button"
+                        aria-label="إرسال الرسالة"
+                        disabled>
+
+                        <i
+                            class="fa-solid fa-paper-plane"
+                            aria-hidden="true">
+                        </i>
+
+                    </button>
+
+                </form>
+
+
+                <div class="ai-composer-footer">
+
+                    <span>
+                        <i
+                            class="fa-solid fa-shield-halved"
+                            aria-hidden="true">
+                        </i>
+
+                        تعامل آمن مع بيانات المحادثة
+                    </span>
+
+
+                    <span
+                        id="aiCharacterCount"
+                        aria-live="off">
+
+                        0 / 4000
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             تنبيه توضيحي
+        =================================================== -->
+        <div
+            class="ai-notice"
+            id="aiServiceNotice"
+            role="note">
+
+            <i
+                class="fa-solid fa-circle-info"
+                aria-hidden="true">
+            </i>
+
+            <p>
+                ردود المساعد إرشادية، والأسعار والتوفر ومواعيد التسليم يؤكدها فريق IBR20.
+                لا ترسل كلمات مرور أو أرقام بطاقات أو رموز تحقق في المحادثة.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================================================
+         تذييل الصفحة
+    =================================================== -->
+    <footer class="ai-footer">
+
+        <div class="ai-footer-inner">
+
+            <a href="index.html" class="ai-footer-brand">
+                IBR للأثاث الخشبي
+            </a>
+
+
+            <p>
+                ©
+                <span id="aiCurrentYear">2026</span>
+                IBR. جميع الحقوق محفوظة.
+            </p>
+
+
+            <a href="contact.html">
+                تواصل معنا
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==================================================
+         ملفات JavaScript
+    =================================================== -->
+
+    <!-- مكتبة Supabase -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
+        defer>
+    </script>
+
+
+    <!-- اتصال المتجر -->
+    <script
+        src="assets/js/store.js"
+        defer>
+    </script>
+
+
+    <!-- نظام المصادقة الموحد -->
+    <script
+        src="assets/js/auth.js"
+        defer>
+    </script>
+
+
+    <!-- تشغيل مساعد IBR AI -->
+    <script
+        src="assets/js/ibr-ai.js?v=2.2.0"
+        defer>
+    </script>
+
+</body>
+
+</html>
